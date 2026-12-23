@@ -1,0 +1,21 @@
+Result for LIT-22456
+
+Status: Automated and passing on QA for all six plans.
+Run command:  mvn test -Dcucumber.filter.tags="@22456"
+Runtime: about 9-10 minutes for six plans.
+
+Plan       | Result
+A          | Passed
+B          | Passed
+C          | Passed
+D          | Passed
+E          | Passed
+Early Bird | Passed
+
+Code added (existing methods unchanged, verified by diff against backup):
+  - src/test/resources/features/ScholasticLibrary.feature : Scenario_22456_01 at the end
+  - src/test/java/com/scholastic/steps/LibrarySteps.java   : 7 new steps at the end
+  - src/main/java/com/scholastic/page/LibraryPage.java     : new BooksCollections toggle
+    methods at the end, plus 3 import lines
+
+Tags: @Smoke @22456 @TestDone, plus @PlanA ... @PlanEarlyBird on the examples

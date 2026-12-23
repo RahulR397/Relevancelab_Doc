@@ -1,0 +1,8 @@
+Ticket: LIT-11715  
+Space: LitProNextGen-MVP
+Title: Automation- In Library, replace "Books" with "Results" at the top of the page
+
+
+Acceptance Criteria 
+
+On the library page, for schooladmin, we need to replace the word "Books" to "Results". When there is only 1 book to show, we say "1 Result" (singular form, not plural)

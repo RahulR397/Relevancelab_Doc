@@ -1,0 +1,12 @@
+Ticket: LIT-22515  
+Space: LitProNextGen-MVP
+Title: Automation - BS - Text correction - In library match tool tip
+
+
+Acceptance Criteria 
+
+Text correction - In library match tool tip
+
+Literacy Pro - Plan A,  Plan B, Plan C, ,  Plan D, Plan E,  The text in the tool tip should be “ Click here to match books in your school library to books and quizzes in Scholastic Literacy Pro.”
+
+Literacy Pro Earlybird  - The text in the tool tip should be “ Click here to match books in your school library to the books in Scholastic Literacy Pro Earlybird.”

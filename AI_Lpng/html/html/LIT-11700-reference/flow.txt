@@ -1,0 +1,31 @@
+Story: LIT-11700 - Zoom functionality in the eReader (student)
+Single scenario, one login, run once per plan. AC numbers refer to story.txt.
+
+Step | Role    | Action                                          | HTML / screenshot                                  | Expected                                     | AC
+1    | Student | Log in (ZoomUser), LITERACY PRO zone            | existing page - no HTML needed                     | Dashboard shown                              | -
+2    | Student | Library, add "With eBooks", Read a random book  | screenshots/01, screenshots/02 (existing methods)  | eReader opens                                | -
+3    | Student | Check left toolbar                              | 03-reader-toolbar.html, screenshots/03             | Zoom icon displayed                          | AC1
+4    | Student | Click Zoom icon                                 | 04-zoom-menu-open.html, screenshots/04             | All options shown, label 100%                | AC2, AC6
+     |         |                                                 | 05-book-container-100.html                         | Default book scale noted                     |
+5    | Student | Click beside the page                           | 04-zoom-menu-open.html                             | Zoom menu closed                             | AC10
+6    | Student | Open menu, click Highlight, then again          | 03-reader-toolbar.html                             | Zoom menu closed, Highlight on then off      | AC10
+7    | Student | Zoom In                                         | 06-after-zoom-in.html                              | 110%, book 10% bigger                        | AC3, AC6
+8    | Student | Zoom Out, Zoom Out                              | 04-zoom-menu-open.html                             | 100%, then 90%                               | AC4, AC6
+9    | Student | Fit to Screen                                   | 04-zoom-menu-open.html                             | 100%                                         | AC5
+10   | Student | 125%, 175%, 200%, 150%                          | 04-zoom-menu-open.html                             | Each value shown and book scaled             | AC7
+11   | Student | Jump to page 1, Next page                       | 07-page-navigation-jump-box.html                   | Still 150%                                   | AC9
+12   | Student | Jump to page 4                                  | 07-page-navigation-jump-box.html                   | Still 150%                                   | AC9
+13   | Student | Close book, reopen the same book                | 08-reader-header-close.html                        | Zoom back to 100%                            | AC8
+-    | -       | (Not a step) End-of-book screen after last page | screenshots/09-reader-end-of-book.png              | No page navigation here, test avoids it      | -
+
+AC11 and AC12 (devices and touch): manual testing only.
+
+How each zoom level is verified (both must match):
+  - Label: text of span.zoom-percent in the zoom menu, e.g. "110%"
+  - Real size: transform scale of #book-container-outer divided by the default (100%) scale
+    of the same book, e.g. 110% = default x 1.10, tolerance 1%
+
+Observed during the runs (not in the story, not asserted):
+  - Zoom out stops at 80%, zoom in stops at 200%
+  - Clicking on the book page itself or on the header keeps the zoom menu open
+  - Double-page books show a spread, so jumping to page 4 can show 5 in the jump box

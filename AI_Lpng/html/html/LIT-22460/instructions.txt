@@ -1,0 +1,19 @@
+Instructions given for story LIT-22460
+
+
+Context:
+You already know the application URL. Log in as a schooladmin and Student and click on library books and check for plan B,C,D,E and Earlybird (Requirement mentioned in story) please check existing scripts and Use the existing methods and continue the automation.
+
+Rules:
+- Use the existing methods but do not modify any existing method. If additional
+  functionality is required, create new methods instead.
+
+- Automate for plan B,C,D,E and Earlybird. 
+Story is already written for plan A add for the Above plans. Don't add any new methods. 
+
+  I will tell you if any changes are needed.
+- Add the scenario to library.feature, steps to librarySteps,
+  page methods to libraryPage. Do not create new feature, step or page files.
+- One scenario with a single login covering all checks.
+
+Attached: Jira screenshot, HTML (see this folder).

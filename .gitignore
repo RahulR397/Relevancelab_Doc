@@ -1,0 +1,30 @@
+# Windows system folders
+$RECYCLE.BIN/
+System Volume Information/
+$*/
+
+# Sensitive recovery keys - never commit
+RLE0737-BitlockerRecoveryKeys/
+
+# Build and dependency output
+node_modules/
+target/
+dist/
+build/
+out/
+bin/
+obj/
+.idea/
+.vscode/
+*.class
+*.log
+
+# Local test/run artifacts
+test-output/
+playwright-report/
+test-results/
+
+# Eclipse workspace metadata and embedded browser data (caches, cookies, sessions)
+.metadata/
+EBWebView/
+.recommenders/

@@ -1,0 +1,36 @@
+Ticket: LIT-11700  
+Space: LitProNextGen-MVP
+Title: Automation- As a student, I want to use zoom functionality so that I can have a better reading experience.
+
+
+Acceptance Criteria: 
+
+Given I am a user 
+
+And I have opened any ebook by clicking on “Read” button, I should see the “Zoom” icon as mentioned  in the design 
+The user clicks on the zoom icon, and it should expand to the screenshots as per below: zoom in, zoom out, fit to screen, 100%, and other percentages. 
+When the user clicks on the zoom-in button,  
+
+It will zoom in by 10%.
+When the user clicks on the zoom-out button,  
+
+It will zoom out by 10%.
+
+When the user clicks on the "Ft to screen" button, the ereader will display the content at 100% most of the time. (If it is not 100%, when the height is more, it will fit the height first, when the length is more, it will fit the length first)
+
+The percentage under the zoom-in and zoom-out buttons shows the percentage of the content is user is viewing. This value changes when zoom functionality is used.  
+
+The other quick selection of percentages from 125% to 200% will allow the user to have a quick selection of the percentage of the content. When it is clicked on, the display would change accordingly. 
+
+
+Additional requirements 
+
+The zoom should be set to default when the book is closed 
+
+The zoom setting should remain when the user is navigating from one page to another or Jumping using jump box
+
+The Zoom menu should close when the user clicks anywhere outside the page and select any other option from the toolbar
+
+This tool should work for tablets/iPads/laptops/Desktops/IWB boards
+
+This tool should be responsive to finger touch and mouse pad interactions on the devices 

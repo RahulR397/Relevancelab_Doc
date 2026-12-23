@@ -1,0 +1,9 @@
+Ticket: LIT-22460  
+Space: LitProNextGen-MVP
+Title: Automate - Verify the Library page of schooladmin
+
+Verify
+
+Textual change under library page for filters
+
+“World of Stories” need to be updated to “Stories of the World”

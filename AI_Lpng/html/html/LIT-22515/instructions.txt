@@ -1,0 +1,16 @@
+Instructions given for LIT-22515
+, combined into one request for reuse.
+
+Context:
+You already know the application URL. Log in as a schooladmin and check in library feature text, please check existing scripts and methods Use the existing methods and continue the automation.
+
+Rules:
+- Use the existing methods but do not modify any existing method. If additional
+  functionality is required, create new methods instead. High priority.
+- Automate for all five plans (A,b,c,d,e) and Early Bird. Functionality is the same across
+  all plans. I will tell you if any changes are needed.
+- Add the scenario to Admin.feature, steps to AdminSteps,
+  page methods to AdminPage. Do not create new feature, step or page files.
+- One scenario with a single login covering all checks.
+
+Attached: Jira screenshot, HTML (see this folder).

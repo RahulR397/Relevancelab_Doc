@@ -1,0 +1,16 @@
+Environment: QA (config.properties: Environment=QA)
+Role: Student
+User: config key ZoomUser (= Student27), password key: pwd
+      The key must exist in src/main/resources/config.properties before the run.
+Zone: LITERACY PRO (same zone name for Early Bird)
+Plans: A, C, D, E and Early Bird
+Plan differences:
+  - Plan B: student has no eBooks on QA ("With eBooks" filter missing, no Read buttons). Not automated.
+  - Plan F: no QA URL ("TBU").
+Test data:
+  - Any eBook. The test picks a random one, so single-page and double-page books both occur.
+  - The eReader reopens a book where the student stopped. The test jumps to page 1 before testing Next.
+Clean up: none. Reading a book to the end awards points to the test student.
+
+Local machine notes:
+  - Before each run, delete empty folders inside the project's downloads folder (OneDrive lock).

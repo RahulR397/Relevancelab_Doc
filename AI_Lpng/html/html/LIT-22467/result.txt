@@ -1,0 +1,38 @@
+LIT-22467 - Automation - BS - Plan B - Some filters should not be shown for student Profile
+Run date: 2026-10-13, Environment: QA, Role: Student (ZoomUser=Student02), Plan B only, one login
+Command: mvn test -Dcucumber.filter.tags="@LIT-22467"
+Result: PASS (1 run, 0 failures)
+
+Scenario: Scenario_22467_01 (ScholasticLibrary.feature) - tags @Smoke @LIT-22467 @22467 @TestDone @PlanB
+Flow: base url (Plan B) -> login as student -> zone LITERACY PRO -> dashboard -> Library >> Books ->
+      open Filters modal -> verify these filters are NOT shown:
+
+  With eBooks                      not shown  PASS
+  With Audio                       not shown  PASS
+  In Scholastic eBook Collections  not shown  PASS
+  With Quizzes                     not shown  PASS
+  With Read & Think                not shown  PASS
+
+Label mapping (Jira wording -> label in the app): eBooks -> "With eBooks", with Audio -> "With Audio",
+In Scholastic eBook collections -> "In Scholastic eBook Collections", with Quizzes -> "With Quizzes",
+with Read and Think -> "With Read & Think".
+
+Validation that the check is not a false pass:
+  - A one-off control run of the same step on Plan A (same student) correctly FAILED listing all five
+    filters as shown, so the check does detect them when present. The control example was removed afterwards.
+  - Plan B filter modal does show the other filters (Titles: Recommended for Me, New Arrivals, Popular Reads,
+    Assigned to Me, In Progress, In My Lexile Range, In My School Library, With HiLo; plus Reading Levels etc.).
+
+Code added (additions only, no existing line changed or removed - verified with git diff):
+  - src/test/resources/features/ScholasticLibrary.feature : Scenario_22467_01 + Plan B Examples
+  - src/test/java/com/scholastic/steps/LibrarySteps.java   : step "the following filters should not be shown in the Library filter modal"
+  - src/main/java/com/scholastic/page/LibraryPage.java      : getDisplayedFilterOptionLabels(), isFilterOptionDisplayed()
+  Existing LibraryPage.selectFilter was not reused: it only prints a message when a filter is missing, so it cannot assert absence.
+
+Assumptions / notes:
+  - "library.feature / librarySteps / libraryPage" in the instructions were taken as ScholasticLibrary.feature,
+    LibrarySteps.java and LibraryPage.java.
+  - Visibility is checked with CSS (rendered, not visibility:hidden) instead of WebElement.isDisplayed(),
+    because Selenium reports filter options hidden by the modal's scroll area as not displayed.
+  - The Titles list in titles.html/screenshot (8 options) was used only to confirm the modal loaded.
+  - The filter panel on Plan B was captured live once (throwaway step, removed).

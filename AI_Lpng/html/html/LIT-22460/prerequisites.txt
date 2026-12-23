@@ -1,0 +1,11 @@
+Environment: QA (config.properties: Environment=QA)
+Role: Schooladmin (config key: SchooladminUser, password key: SchooladminTeacherpwd)
+Role: Student (config key: NewUser, password key: pwd)
+Zone: LITERACY PRO
+Plans: B,C,D,E and Earlybird
+Test data: none.
+Clean up: none.
+
+Local machine notes:
+  - Before each run, delete empty folders inside the project's downloads folder.
+    Otherwise the startup hook fails with AccessDeniedException (OneDrive lock).

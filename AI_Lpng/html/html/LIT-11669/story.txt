@@ -1,0 +1,12 @@
+Ticket: LIT-11669  
+Space: LitProNextGen-MVP
+Title: Automation - As a user, i want to see the number of pages for a book at the back of the book card
+
+
+Acceptance Criteria: 
+
+Given I am a user 
+
+As a user , when i flip the book card, I should see the number of pages in addition to the other metadata. This number of pages can be right below the Word Count. 
+
+if for any reason, the number of pages is not available, then don't show the tag.

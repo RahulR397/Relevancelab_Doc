@@ -1,0 +1,40 @@
+Result for LIT-11700  (written by Claude after the final run on 2026-10-10)
+
+Status: Automated. Passing on QA for 5 of 6 plans. Plan B could not be automated (see below).
+Run command:  mvn test -Dcucumber.filter.tags="@LIT-11700"
+Runtime: about 14 minutes for five plans.
+
+Plan       | Result   | Book opened in final run
+A          | Passed   | The Wonderful Microscope
+B          | Disabled | "With eBooks" filter not available for ZoomUser, no Read buttons
+C          | Passed   | Two Violins
+D          | Passed   | Stories by Chekhov: The Shoemaker and The Devil
+E          | Passed   | All Aboard! Plane
+Early Bird | Passed   | I'm not Tired (double-page book)
+
+Acceptance criteria coverage: AC1-AC10 automated. AC11 (tablet/iPad/IWB) and AC12 (finger touch)
+not automated: the suite runs desktop Chrome only. See flow.txt for the AC numbering.
+
+Code added (existing methods unchanged, verified by diff against QAAI_backup_LIT-11700):
+  - src/test/resources/features/ScholasticLibrary.feature : Scenario_11700_01 at the end
+                                                           (Plan B example commented out)
+  - src/test/java/com/scholastic/steps/LibrarySteps.java   : 16 new eReader zoom steps at the end
+  - src/main/java/com/scholastic/page/LibraryPage.java     : new eReader zoom methods at the end
+  - src/main/resources/config.properties                   : new key ZoomUser=Student27 at the end
+
+Tags: @Smoke @LIT-11700 @11700 @TestDone @Read, plus @PlanA ... @PlanEarlyBird on the examples
+
+Decisions made where the folder was unclear:
+  - Role: prerequisites.txt said School Admin, but the story and instructions say student, and the
+    password key "pwd" is the student password. Used a student.
+  - ZoomUser did not exist in config. Added ZoomUser=Student27, the student the existing
+    "read one book" scenario already uses on all plans. Change it if you want another student.
+
+Behaviour found during the runs (not in the story):
+  - Zoom out stops at 80%, zoom in stops at 200%.
+  - Clicking on the book page itself keeps the zoom menu open. Clicking beside it closes it.
+  - The eReader resumes where the student stopped. The test jumps to page 1 before testing "Next".
+  - Double-page books show spreads, so jumping to page 4 can show 5 in the jump box.
+  - Reading to the last page awards points to the test student (happened once on Plan E).
+
+captured/ folder: live page HTML of each zoom state, saved during the investigation (about 15 MB).

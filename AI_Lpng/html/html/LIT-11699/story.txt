@@ -1,0 +1,36 @@
+Ticket: LIT-11699  
+Space: LitProNextGen-MVP
+Title: Automation- As a student, I want to use Highlight functionality so that I can have a better reading experience.
+
+
+Acceptance Criteria: 
+
+Given I am a user 
+
+And I have opened any ebook by clicking on “Read” button, I should see the “highlighter” icon as mentioned  in the design 
+
+When the user clicks on the Highlighter icon, it should expand into four icons: 
+
+Highlighter - By default, the highlighter should be selected, the highlighter icon should be shown when the cursor is on the page and when the user double clicks on the word and it should be highlighted. when the user drags the highlighter on the group of words then they should be highlighted at once
+
+color selection - by default, the fist color should be selected, when the user changes the color the color of the highlighter should change new color. The color should still remain the same for already highlighted words
+
+Eraser  - when the user select the eraser and clicks on the highlighted word then the highlight should be removed. 
+
+Delete all - when the user clicks on it the Delete prompt should be shown as mentioned in the below SS
+
+CTA: Cancel -click on it and the popup will close 
+
+Yes, Delete : Clicking on it all the highlighter for this book should be deleted.
+
+
+
+Additional requirements 
+
+The highlights should be retained till the book is closed.
+
+The highlighter menu should close when the user clicks anywhere outside the page and select any other option from the toolbar
+
+This should work for tablets/iPads/laptops/Desktops/IWB boards
+
+This tool should be responsive to finger touch and mouse pad interactions on the devices 

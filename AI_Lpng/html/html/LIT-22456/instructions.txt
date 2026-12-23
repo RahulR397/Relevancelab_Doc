@@ -1,0 +1,18 @@
+Instructions given for LIT-22456, combined into one request for reuse.
+
+Context:
+You already know the application URL. Log in as a School Admin and navigate to the
+Library using the existing methods. In the Library, there are two options: Books and
+Collections. Click on Books to view the available books. I have shared the HTML, and
+the Books section is automated. Use the existing methods and continue the automation.
+
+Rules:
+- Use the existing methods but do not modify any existing method. If additional
+  functionality is required, create new methods instead. High priority.
+- Automate for all five plans (A-E) and Early Bird. Functionality is the same across
+  all plans. I will tell you if any changes are needed.
+- Add the scenario to ScholasticLibrary.feature, steps to LibrarySteps,
+  page methods to LibraryPage. Do not create new feature, step or page files.
+- One scenario with a single login covering all checks.
+
+Attached: Jira screenshot, Library page screenshot, toggle HTML (see this folder).

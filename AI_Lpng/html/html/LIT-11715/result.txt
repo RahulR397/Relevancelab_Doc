@@ -1,0 +1,35 @@
+LIT-11715 - Automation - In Library, replace "Books" with "Results" at the top of the page
+Run date: 2026-10-14, Environment: PROD, Role: Schooladmin, one login per plan
+Command: mvn test -Dcucumber.filter.tags="@LIT-11715"
+Result: 6 run, 6 passed, 0 failed (about 6 minutes)
+
+Scenario: Scenario_11715_01 (Admin.feature) - Scenario Outline, Examples per plan
+
+  Plan A      PASS  "12,645 Results"
+  Plan B      PASS  "12,655 Results"
+  Plan C      PASS  "3,584 Results"
+  Plan D      PASS  "3,647 Results"
+  Plan E      PASS  "12,644 Results"
+  Early Bird  PASS  "60 Results"
+
+Flow: base url -> login as Schooladmin -> select zone LITERACY PRO -> dashboard launched ->
+      Library -> Books (existing "user navigate to Library page") -> read the count label above the
+      books (//div[@class='book-collection']/div/label) once it has loaded.
+
+Check: the label must not contain "Books" and must equal "<count> Results", or "1 Result" when the
+       count is 1 (singular rule from the AC).
+
+Code added (additions only, no existing line changed or removed - verified by diff against backup):
+  - src/test/resources/features/Admin.feature        : Scenario_11715_01 (@Smoke @LIT-11715 @11715 @TestDone) + 6 Examples
+  - src/test/java/com/scholastic/steps/AdminStep.java : step "the Library result count should be displayed as Results instead of Books"
+  - src/main/java/com/scholastic/page/AdminPage.java  : getLibraryResultCountLabelText()
+
+Assumptions / notes:
+  - AC2 (singular "1 Result") is built into the check but was NOT exercised in this run: every plan's
+    default Library shows more than one book. A title search does not return a single book (fuzzy
+    match returns hundreds). User decided (2026-10-14) not to test 1 result separately; if the count is
+    ever 1, the same step expects exactly "1 Result" ("1 Results" or "1 Book" would fail).
+  - No HTML was provided; the page was explored live on PROD with the page capture helper
+    (temporary exploration files were removed afterwards).
+  - config was switched to Environment=PROD by the user for this run; switch it back to QA when done.
+  - Other uncommitted changes in the working tree belong to earlier stories and were left as is.

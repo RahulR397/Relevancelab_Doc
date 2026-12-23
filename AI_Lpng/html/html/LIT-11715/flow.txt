@@ -1,0 +1,1 @@
+Log in as a School Admin and navigate to Lab → Library → Books. At the top, you should see the results. Earlier, it displayed “Books,” but now it should display “Results.” This is the flow.

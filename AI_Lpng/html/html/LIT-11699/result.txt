@@ -1,0 +1,19 @@
+Result for LIT-11699
+
+Status: Automated, NOT yet passing on QA. Latest Plan A run failed on the first drag highlight.
+Run command:  mvn test -Dcucumber.filter.tags="@11699"
+
+Latest Plan A attempts (QA):
+  - Drag highlight over a line of 4 words: passed in some runs, highlighted 0-1 words in others.
+  - Colour change to the second swatch: icon changes to F29249 (passed).
+  - Eraser, menu closing on outside click, Delete all with No / Yes, Delete: passed when reached.
+  - Single click on a word after reopening Add highlight: not reached in latest run.
+Earlier all-plans run (double-click version): all six plans failed (drag highlight flakiness,
+  Plan B has no Read button for this student, Early Bird menu option not displayed).
+
+Code added (existing methods unchanged; git diff shows only added lines):
+  - src/test/resources/features/ScholasticLibrary.feature : Scenario_11699_01 at the end
+  - src/test/java/com/scholastic/steps/LibrarySteps.java   : highlight steps at the end
+  - src/main/java/com/scholastic/page/LibraryPage.java     : eReader highlight methods at the end
+
+Tags: @Smoke @LIT-11699 @11699 @TestDone @Read, plus @PlanA ... @PlanEarlyBird on the examples

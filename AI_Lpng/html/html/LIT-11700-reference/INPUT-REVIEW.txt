@@ -1,0 +1,69 @@
+INPUT REVIEW - LIT-11700
+Compares the folder you gave (html/LIT-11700) with this complete reference folder.
+Your original folder is unchanged, apart from flow.txt and result.txt that Claude wrote there.
+
+Status legend:
+  GOOD    = given and correct, used as is
+  FIXED   = given, but had a mistake or contradiction, corrected here
+  RENAMED = given and useful, copied with a descriptive name
+  ADDED   = missing, added here (captured live from QA during the investigation)
+  REMOVE  = given, but should not be in the input folder
+  NOT NEEDED = given, but did not add anything
+
+=====================================================================================================
+Your file                  | Status     | Reference file                     | Why
+=====================================================================================================
+story.txt                  | FIXED      | story.txt                          | Content complete. AC numbers added
+                           |            |                                    | (AC1-AC12) so flow and result can refer
+                           |            |                                    | to them. AC11-12 marked manual.
+instructions.txt           | FIXED      | instructions.txt                   | Said "Click on Books then select ebooks"
+                           |            |                                    | (fine). Removed the Books/Collections
+                           |            |                                    | text copied from LIT-22456. Added the
+                           |            |                                    | execution line.
+prerequisites.txt          | FIXED      | prerequisites.txt                  | Role said School Admin, story is Student.
+                           |            |                                    | ZoomUser key did not exist in config.
+                           |            |                                    | "confirmed by run" was template text.
+                           |            |                                    | Plan B difference added.
+result.txt                 | REMOVE     | (none - Claude writes it)          | Was pre-filled as "passing on all six
+                           |            |                                    | plans" before any code existed.
+(missing)                  | ADDED      | flow.txt                           | Steps in order, each with its HTML file,
+                           |            |                                    | expected result and AC number.
+zoom.html                  | RENAMED    | 03-reader-toolbar.html             | Toolbar with Zoom icon. Very useful.
+zoom2.html                 | NOT NEEDED | (dropped)                          | Same Zoom icon element already inside
+                           |            |                                    | zoom.html.
+zoom3.html                 | RENAMED    | 04-zoom-menu-open.html             | Zoom menu. The most useful file: gave
+                           |            |                                    | every zoom option locator.
+(missing)                  | ADDED      | 05-book-container-100.html         | Where the zoom is applied to the page
+                           |            |                                    | (transform: scale). Needed to check the
+                           |            |                                    | page really resizes, not just the label.
+(missing)                  | ADDED      | 06-after-zoom-in.html              | Same element after Zoom In: proves 110%
+                           |            |                                    | = default scale x 1.10.
+(missing)                  | ADDED      | 07-page-navigation-jump-box.html   | Previous, jump box and Next for AC9.
+(missing)                  | ADDED      | 08-reader-header-close.html        | Book title and close button for AC8.
+image (13).png             | RENAMED    | screenshots/01-library-books.png   | Library page.
+image (14).png             | RENAMED    | screenshots/02-library-filter-     | Filter modal with "With eBooks".
+                           |            |   with-ebooks.png                  |
+image (11).png             | RENAMED    | screenshots/03-reader-zoom-icon.png| eReader with Zoom tooltip.
+image (12).png             | RENAMED    | screenshots/04-reader-zoom-menu-   | Zoom menu open.
+                           |            |   open.png                         |
+(missing)                  | ADDED      | screenshots/09-reader-end-of-      | Screen after the last page. Explains why
+                           |            |   book.png                         | the test jumps to page 1 first.
+(missing, optional)        | -          | Jira screenshot                    | Not needed: story.txt had the full text.
+=====================================================================================================
+
+Summary
+  Required and given well : story text, zoom menu HTML, toolbar HTML, screenshots, rules
+  Required but missing    : flow, HTML of the zoomed page, page navigation, reader header/close
+  Given with mistakes     : prerequisites (role, user key, template text)
+  Should not be given     : result.txt
+  Not needed              : zoom2.html (duplicate), Library/filter HTML (existing methods cover it)
+
+Effect of the gaps on this story
+  - 3 extra investigation runs to capture the missing HTML (about 10 minutes)
+  - 3 failed test runs that a note about double-page books and resumed reading could have avoided
+  - 1 decision Claude had to make alone: Student vs School Admin
+
+Rule of thumb for the next story
+  HTML is needed for every NEW element or state the story touches.
+  HTML is NOT needed for pages that existing methods already handle (login, dashboard, Library list,
+  filters). Mention those in flow.txt as "existing page".

@@ -1,0 +1,18 @@
+Story: LIT-XXXXX - SAMPLE: Teacher assigns a book and the student sees it
+(This is a sample. Replace the details and the HTML with your real story.)
+
+Step | Role    | Action                                  | HTML file                             | Expected
+1    | Teacher | Log in, select LITERACY PRO zone        | (existing page - no HTML needed)      | Dashboard shown
+2    | Teacher | Open Library                            | 02-library-books.html                 | Library / Books shown, Books toggle bold
+3    | Teacher | Click "Choose Activity" on a book       | 03-library-assign-modal.html          | Assign modal opens with class dropdown
+4    | Teacher | Select Class-01, click Assign           | 04-library-assign-success-toast.html  | Toast "Book assigned successfully"
+5    | Teacher | Open Reports, select Class-01           | 05-reports-list-teacher.html          | Assigned book appears in the report
+6    | Student | Log out, log in as ExtUser (Student21)  | (existing page - no HTML needed)      | Student home shown
+7    | Student | Open My Books                           | 06-student-mybooks.html               | Assigned book shown with Read button
+
+Roles in order: Teacher (TeacherUser), then Student (ExtUser). Log out between roles.
+Plans: A, B, C, D, E, Early Bird
+Plan differences:
+  - Early Bird: Read button label differs, see 06-student-mybooks-earlybird.html
+Test data: Class-01 must have Student21. Any eBook with a quiz.
+Clean up: Unassign the book at the end so the test can be rerun.

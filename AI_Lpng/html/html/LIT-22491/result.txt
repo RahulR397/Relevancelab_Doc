@@ -1,0 +1,55 @@
+Result for LIT-22491  (written by Claude on 2026-10-13)
+(The result.txt that was here before was a copy of LIT-11669's result.)
+
+Status: Automated and passing on QA for all six plans: A, B, C, D, E and Early Bird.
+Run command:  mvn test -Dcucumber.filter.tags="@LIT-22491"
+Runtime: about 3 minutes per plan.
+
+Plan       | Result                       | Organization       | Enable Family Zone
+A          | Passed (also after the fix)  | AUTOMATION_PLANA   | enabled
+B          | Passed                       | AUTOMATION_PLANB   | enabled
+C          | Passed                       | AUTOMATION_PLANC   | enabled
+D          | Passed                       | AUTOMATION_PLAND   | enabled
+E          | Passed                       | AUTOMATION_PLANE   | enabled
+Early Bird | Passed after the fix below   | AUTOMATION_EARLYBIRD | enabled
+
+Acceptance criteria coverage (numbering in flow.txt):
+  AC1 "Enable Family Zone" enabled by default - automated, with the limitation below
+
+IMPORTANT LIMITATION - please read
+  The story is about a NEW ORGANIZATION. Following the instructions (LIT-10836/10837), the test creates
+  a new School Admin, not a new organization. The new admin joins the plan's existing organization
+  (AUTOMATION_PLANA and so on), so the test checks the Family Zone setting of that existing organization.
+  - If someone turns Family Zone off for that organization, this test fails although new organizations
+    may be correct.
+  - It does not prove that a brand-new organization gets Family Zone on by default.
+  A true test needs an organization created in SDM. If that is possible on QA, share the steps or HTML.
+
+How "enabled" is verified (all must match):
+  - input#toggle-enable_parent_zone is selected, aria-checked="true",
+    and the switch label reads "Enable Family Zone is enabled"
+
+Code added (existing methods unchanged, verified with git diff: 0 lines removed):
+  - src/test/resources/features/Admin.feature           : Scenario_22491_01 at the end
+  - src/test/java/com/scholastic/steps/AdminStep.java   : 1 new step at the end
+  - src/main/java/com/scholastic/page/AdminPage.java    : 3 new Family Zone methods at the end
+  - Reuses the LIT-10836/10837 admin creation and onboarding steps, the tab check and the existing
+    "verify the Family Zone section and their fields exists" step. Nothing committed.
+
+Tags: @Smoke @LIT-22491 @22491 @TestDone, plus @PlanA ... @PlanEarlyBird on the examples
+
+Fix made during the runs:
+  - Early Bird onboarding starts with "Let's Start" instead of "Let's Go" (same five screens otherwise).
+    The first onboarding button is now a column (StartButton) in the examples.
+
+Side effects on QA (same as the existing LIT-10837 scenario):
+  - Every run creates a new School Admin (schooladmin<random>) in each plan's organization.
+  - The existing code saves that user name in the root config.properties (NewAdminUser).
+
+Decisions and assumptions:
+  - Onboarding: the screen-by-screen text checks of LIT-10837 are Plan A text, so only the navigation
+    steps were reused (Let's Go/Let's Start, three next screens, Let's Go, dashboard).
+  - "Check all tabs": Dashboard, Library, Assessment, Reports and Settings. The existing step skips a tab
+    that a plan does not have.
+
+captured/ folder: Early Bird admin onboarding screens and the walk-through log.

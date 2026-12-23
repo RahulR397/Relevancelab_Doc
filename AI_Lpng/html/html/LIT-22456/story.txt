@@ -1,0 +1,12 @@
+Ticket: LIT-22456  (parent story: LIT-13779)
+Space: LitProNextGen-MVP
+Title: Automation - BS - Toggle for Books and Collections
+Screenshot: screenshots/00-jira-story-LIT-22456.png
+
+Description:
+Can we make the text also clickable along with the toggle for "collections" and "Books"
+
+Acceptance Criteria:
+AC1: Given I am a user, I want the text "Collections" and "Books" to be clickable to swap the toggle
+AC2: And also the text "Books" and "Collections" to be highlighted in bold based on the selection
+AC3: Note: there is no change in other functionalities

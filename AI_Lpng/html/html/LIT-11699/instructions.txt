@@ -1,0 +1,17 @@
+Instructions given for LIT-11699, combined into one request for reuse.
+
+Context:
+Log in as a STUDENT and navigate to the Library using the existing methods. In the Library, Books is
+selected by default. Add the "With eBooks" filter and click Read on any random book. The eReader opens
+with the highlight option in the left toolbar. Use the existing methods and continue the automation.
+
+Rules:
+- Use the existing methods but do not modify any existing method. If additional functionality is
+  required, create new methods instead. High priority.
+- Automate for Plans A,B,C,D,E and Early Bird. Functionality is the same across all plans unless listed
+  in prerequisites.txt.
+- Add the scenario to ScholasticLibrary.feature, steps to LibrarySteps, page methods to LibraryPage.
+  Do not create new feature, step or page files.
+- One scenario with a single login covering all checks.
+
+Execution: run on QA for all plans and write result.txt.

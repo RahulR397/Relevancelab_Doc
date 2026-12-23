@@ -1,0 +1,41 @@
+Story: LIT-11700 - As a student, I want to use zoom functionality so that I can have a better reading experience
+Single scenario, one login, run once per plan. Written by Claude from story.txt, instructions.txt and live captures.
+
+Acceptance criteria (numbered from story.txt):
+AC1  Zoom icon shown after opening an eBook with "Read"
+AC2  Zoom menu shows zoom in, zoom out, fit to screen, 100% and other percentages
+AC3  Zoom in = +10%
+AC4  Zoom out = -10%
+AC5  Fit to screen shows 100% most of the time
+AC6  Percentage under zoom in/out shows the current zoom and changes with it
+AC7  Quick selection 125%-200% changes the display
+AC8  Zoom goes back to default when the book is closed
+AC9  Zoom is kept on page navigation and jump box
+AC10 Zoom menu closes on click outside the page and on another toolbar option
+AC11 Works on tablets / iPads / laptops / desktops / IWB      -> NOT automated (desktop Chrome only)
+AC12 Responsive to finger touch and mouse pad                  -> NOT automated (no touch device)
+
+Step | Role    | Action                                   | HTML / capture                       | Expected                                  | AC
+1    | Student | Log in (ZoomUser), LITERACY PRO zone     | existing page                        | Dashboard shown                           | -
+2    | Student | Library, "With eBooks" filter, Read random book | existing methods                | eReader opens                             | -
+3    | Student | Check toolbar                            | zoom.html, zoom2.html                | Zoom icon displayed                       | AC1
+4    | Student | Click Zoom icon                          | zoom3.html, captured/02              | All options shown, label 100%             | AC2, AC6
+5    | Student | Zoom In                                  | captured/03-after-zoom-in            | 110%                                      | AC3, AC6
+6    | Student | Zoom Out, Zoom Out                       | -                                    | 100%, then 90%                            | AC4, AC6
+7    | Student | Fit to Screen                            | captured/05-after-fit-to-screen      | 100%                                      | AC5
+8    | Student | 125%, 175%, 200%, 150%                   | captured/04-after-150                | Each value shown                          | AC7
+9    | Student | Next page                                | -                                    | Still 150%                                | AC9
+10   | Student | Jump box page 4                          | -                                    | Still 150%                                | AC9
+11   | Student | Open menu, click blank area beside page  | -                                    | Zoom menu closed                          | AC10
+12   | Student | Open menu, click Highlight (then again)  | captured/07-after-highlight          | Zoom menu closed, Highlight on then off   | AC10
+13   | Student | Close book, reopen same book             | captured/08-after-close              | Zoom back to 100%                         | AC8
+
+How each zoom level is verified (both must match):
+  - Label: text of span.zoom-percent in the zoom menu, e.g. "110%"
+  - Real size: transform scale of #book-container-outer divided by the default (100%) scale
+    of the same book, e.g. 110% = default x 1.10, tolerance 1%
+
+Observed during capture (not in the story, not asserted):
+  - Zoom out stops at 80%, zoom in stops at 200%
+  - Clicking on the book page itself or on the header keeps the zoom menu open
+  - Double-page books show a spread, so jumping to page 4 can show 5 in the jump box

@@ -1,0 +1,25 @@
+Story: LIT-11669 - Number of pages at the back of the book card (student)
+Single scenario, one login, run once per plan. Written by Claude from story.txt, instructions.txt and the HTML in this folder.
+
+Acceptance criteria (numbered by Claude from story.txt):
+AC1  When the book card is flipped, the number of pages is shown with the other metadata, right below Word Count
+AC2  If the number of pages is not available, the tag is not shown
+
+Step | Role    | Action                                          | HTML / screenshot                         | Expected                                         | AC
+1    | Student | Log in (ZoomUser), LITERACY PRO zone            | existing page                             | Dashboard shown                                  | -
+2    | Student | Library, add "With eBooks" filter               | existing methods                          | eBook results shown (e.g. 880 on Plan A)         | -
+3    | Student | For every card on every results page: flip it   | flipBook.html, screenshots/FlipbuttononBooks.png | Back of the card shown                    | -
+4    | Student | Check the back of the card                      | afterFlipBook.html                        | "Pages: <n>" right after "Word Count:", n > 0    | AC1
+     |         |                                                 |                                           | or no Pages tag at all                           | AC2
+5    | Student | Flip the card back, go to the next card / page  | -                                         | -                                                | -
+6    | Student | After the last page                             | -                                         | Cards checked = Library result count             | -
+
+What counts as a failure:
+  - "Pages" tag shown with an empty, 0, null or non-number value
+  - "Pages" tag not the line right after "Word Count", or not shown below it
+  - "Pages" tag present but not visible after flipping
+  - No card at all shows a page count
+  - Number of cards checked differs from the "<n> Results" label
+
+Interpretation: "check for all ebooks" = every card of the "With eBooks" results, on every page.
+Books without a Pages tag are allowed (AC2) and are listed in the test log.

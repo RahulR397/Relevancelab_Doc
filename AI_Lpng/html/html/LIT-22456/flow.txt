@@ -1,0 +1,22 @@
+Story: LIT-22456 - Automation - BS - Toggle for Books and Collections
+Single scenario, one login, run once per plan.
+
+Step | Role         | Action                                   | HTML file / page                 | Expected                                              | AC
+1    | School Admin | Log in, select LITERACY PRO zone         | (existing page - no HTML needed) | Dashboard shown                                       | -
+2    | School Admin | Open Library, click Books                | (existing method openLibrary)    | URL contains library/books-list                       | -
+3    | School Admin | Check the toggle                         | 01-default.html                  | Books and Collections text and switch displayed       | -
+4    | School Admin | Check default state                      | 01-default.html                  | Books selected and bold, Collections not bold, heading Books | AC2
+5    | School Admin | Click "Books" text (already selected)    | 01-default.html                  | Stays on Books, Books bold                            | AC1
+6    | School Admin | Click "Collections" text                 | 02-after-click-collections.html  | Swaps to Collections, Collections bold, heading Collections | AC1, AC2
+7    | School Admin | Click "Collections" text again           | 02-after-click-collections.html  | Stays on Collections, Collections bold                | AC1
+8    | School Admin | Click "Books" text                       | 01-default.html                  | Swaps to Books, Books bold, heading Books             | AC1, AC2
+9    | School Admin | Click the switch                         | 02-after-click-collections.html  | Swaps to Collections, Collections bold                | AC3
+10   | School Admin | Click the switch again                   | 01-default.html                  | Swaps to Books, Books bold                            | AC3
+
+How each check is verified:
+  - Selected option: switch checkbox unchecked = Books, checked = Collections
+  - Selected label: class contains "toggle-filter-lbl-selected"
+  - Bold: computed font-weight 700 for selected, 400 for not selected (threshold 600)
+  - Heading: last breadcrumb sub-heading text is "Books" or "Collections"
+
+Plan differences: none found. All six plans behave the same.

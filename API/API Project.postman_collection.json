@@ -1,0 +1,224 @@
+{
+  "info": {
+    "_postman_id": "58dab28d-80d8-4f77-9799-ac6046cbbd36",
+    "name": "July Batch API Project",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "40013453"
+  },
+  "item": [
+    {
+      "name": "Add Place API",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "/**\n * Verify the Status code\n * Response time is less than 2 sec\n * Verify Response Body Status\n * Verify Response Body Scope\n * Verify Response Body place_id\n * \n */\n\npm.test(\"Verify Status Code\", function(){\n    pm.response.to.have.status(200);\n});\n\npm.test(\"Status code is 200\", function () {\n    pm.response.to.have.status(200);\n});\n\npm.test(\"Response time is less than 2 sec\", function () {\n    pm.expect(pm.response.responseTime).to.be.below(2000);\n});\n\npm.test(\"Verify Response Body Status\", function () {\n    var jsonData = pm.response.json();\n    pm.expect(jsonData.status).to.eql(\"OK\");\n});\n\npm.test(\"Verify Response Body Scope\", function () {\n    var jsonData = pm.response.json();\n    pm.expect(jsonData.scope).to.eql(\"APP1\");\n});\n\npm.test(\"Verify Response Body place_id\", function () {\n    var jsonData = pm.response.json();\n    pm.expect(jsonData.place_id).to.be.a(\"string\");\n});"
+            ]
+          }
+        }
+      ],
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n    \"location\": {\n        \"lat\": -40.403494,\n        \"lng\": 40.407362\n    },\n    \"accuracy\": 100,\n    \"name\": \"GSIT Office\",\n    \"phone_number\": \"(+91) 983 893 4444\",\n    \"address\": \"GrowSkillIT, Mumbai\",\n    \"types\": [\n        \"Office\"\n    ],\n    \"website\": \"http://www.gsit.com\",\n    \"language\": \"English-IN\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://rahulshettyacademy.com/maps/api/place/add/json?key=qaclick123",
+          "protocol": "https",
+          "host": [
+            "rahulshettyacademy",
+            "com"
+          ],
+          "path": [
+            "maps",
+            "api",
+            "place",
+            "add",
+            "json"
+          ],
+          "query": [
+            {
+              "key": "key",
+              "value": "qaclick123"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Get Place API",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "/**\r\n * Verify the Status code\r\n * Response time is less than 2 sec\r\n * Verify Response Body Msg\r\n * \r\n * \r\n */\r\n\r\npm.test(\"Verify Status Code\", function(){\r\n    pm.response.to.have.status(404);\r\n});\r\n\r\n\r\npm.test(\"Response time is less than 2 sec\", function () {\r\n    pm.expect(pm.response.responseTime).to.be.below(2000);\r\n});\r\n\r\npm.test(\"Verify Response Body Msg\", function () {\r\n    var jsonData = pm.response.json();\r\n    pm.expect(jsonData.msg).to.eql(\"Get operation failed, looks like place_id  doesn't exists\");\r\n});"
+            ]
+          }
+        }
+      ],
+      "request": {
+        "auth": {
+          "type": "bearer"
+        },
+        "method": "GET",
+        "header": [
+          {
+            "key": "Cookie",
+            "value": ""
+          }
+        ],
+        "url": {
+          "raw": "http://rahulshettyacademy.com/maps/api/place/get/json?place_id=5c99c2c9a54514ed561f7ab7a86df2ee&key=qaclick123",
+          "protocol": "http",
+          "host": [
+            "rahulshettyacademy",
+            "com"
+          ],
+          "path": [
+            "maps",
+            "api",
+            "place",
+            "get",
+            "json"
+          ],
+          "query": [
+            {
+              "key": "place_id",
+              "value": "5c99c2c9a54514ed561f7ab7a86df2ee"
+            },
+            {
+              "key": "key",
+              "value": "qaclick123"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Update Place API",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "/**\r\n * Verify the Status code\r\n * Response time is less than 2 sec\r\n * Verify Response Body Msg\r\n * \r\n * \r\n */\r\n\r\npm.test(\"Verify Status Code\", function(){\r\n    pm.response.to.have.status(404);\r\n});\r\n\r\n\r\npm.test(\"Response time is less than 2 sec\", function () {\r\n    pm.expect(pm.response.responseTime).to.be.below(2000);\r\n});\r\n\r\npm.test(\"Verify Response Body Msg\", function () {\r\n    var jsonData = pm.response.json();\r\n    pm.expect(jsonData.msg).to.eql(\"Update address operation failed, looks like the data doesn't exists\");\r\n});"
+            ]
+          }
+        }
+      ],
+      "request": {
+        "method": "PUT",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n\"place_id\":\"5c99c2c9a54514ed561f7ab7a86df2ee\",\n\"address\":\"GrowskillIT Hyderabad\",\n\"key\":\"qaclick123\"\n}",
+          "options": {
+            "raw": {
+              "language": "text"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://rahulshettyacademy.com/maps/api/place/update/json?place_id=5c99c2c9a54514ed561f7ab7a86df2ee&key=qaclick123",
+          "protocol": "https",
+          "host": [
+            "rahulshettyacademy",
+            "com"
+          ],
+          "path": [
+            "maps",
+            "api",
+            "place",
+            "update",
+            "json"
+          ],
+          "query": [
+            {
+              "key": "place_id",
+              "value": "5c99c2c9a54514ed561f7ab7a86df2ee"
+            },
+            {
+              "key": "key",
+              "value": "qaclick123"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Delete Place API",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "/**\r\n * Verify the Status code\r\n * Response time is less than 2 sec\r\n * Verify Response Body Msg\r\n * \r\n */\r\n\r\npm.test(\"Verify Status Code\", function(){\r\n    pm.response.to.have.status(404);\r\n});\r\n\r\n\r\npm.test(\"Response time is less than 2 sec\", function () {\r\n    pm.expect(pm.response.responseTime).to.be.below(2000);\r\n});\r\n\r\npm.test(\"Verify Response Body Msg\", function () {\r\n    var jsonData = pm.response.json();\r\n    pm.expect(jsonData.msg).to.eql(\"Delete operation failed, looks like the data doesn't exists\");\r\n});"
+            ]
+          }
+        }
+      ],
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n\n    \"place_id\":\"5c99c2c9a54514ed561f7ab7a86df2ee\"\n}\n",
+          "options": {
+            "raw": {
+              "language": "text"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://rahulshettyacademy.com/maps/api/place/delete/json?key=qaclick123",
+          "protocol": "https",
+          "host": [
+            "rahulshettyacademy",
+            "com"
+          ],
+          "path": [
+            "maps",
+            "api",
+            "place",
+            "delete",
+            "json"
+          ],
+          "query": [
+            {
+              "key": "key",
+              "value": "qaclick123"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "New Request",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": ""
+        }
+      },
+      "response": []
+    }
+  ]
+}

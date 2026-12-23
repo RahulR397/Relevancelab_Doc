@@ -1,0 +1,46 @@
+LIT-22467 - Automation - BS - Plan B - Some filters should not be shown for student Profile
+
+AUTOMATION STATUS: Automated and passed (QA, 2026-10-13)
+
+What is automated
+Scenario_22467_01 - "Verify some filters are not shown in the Library filters for a student"
+Feature file : ScholasticLibrary.feature
+Tags         : @Smoke @LIT-22467 @22467 @TestDone @PlanB
+Plan         : Plan B only
+Role         : Student (config key ZoomUser = Student02, QA)
+Logins       : one login covers all checks
+
+Automated steps (from start)
+1. Set the application base URL to Plan B (India.PlanB.zone2) and launch the application URL.
+2. Log in as the student user.
+3. Select the zone "LITERACY PRO".
+4. Verify the student dashboard is launched.
+5. Navigate to Library >> Books.
+6. Open the Filters modal.
+7. Verify the filters modal is loaded (Titles section is displayed).
+8. Verify the following filters are NOT shown in the Filters modal:
+     - With eBooks
+     - With Audio
+     - In Scholastic eBook Collections
+     - With Quizzes
+     - With Read & Think
+   (Jira wording: eBooks, with Audio, In Scholastic eBook collections, with Quizzes, with Read and Think)
+9. The test fails and lists the filters if any of the five is shown.
+
+Result
+All five filters are not shown for the Plan B student - PASS.
+Check validated with a one-off control run on Plan A (same student): the step correctly failed and listed all
+five filters as shown, so the check is not a false pass. The control was removed afterwards.
+
+Code added (new code only, no existing method modified)
+- ScholasticLibrary.feature : Scenario_22467_01 with Plan B Examples
+- LibrarySteps.java         : step "the following filters should not be shown in the Library filter modal"
+- LibraryPage.java          : getDisplayedFilterOptionLabels(), isFilterOptionDisplayed()
+
+How to run
+mvn test -Dcucumber.filter.tags="@LIT-22467"
+
+Notes
+- Before each run, delete empty folders inside the project's downloads folder (OneDrive lock issue on the local machine).
+- Visibility is checked with CSS instead of Selenium isDisplayed(), because options hidden by the modal's scroll area
+  are otherwise reported as not displayed.

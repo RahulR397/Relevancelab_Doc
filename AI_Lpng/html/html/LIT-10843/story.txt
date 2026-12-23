@@ -1,0 +1,100 @@
+Ticket: LIT-10843  
+Space: LitProNextGen-MVP
+Title: Automate - Verify the Library page of schooladmin
+
+Verify
+
+Verify the Library page of schooladmin
+
+verify the textbox of library page.
+
+verify the left option of library page.
+
+Note-- if anything missed in story please refer page screenhot 
+
+
+Acceptance Criteria 
+
+Given I am a user (schooladmin) 
+
+Steps:
+
+1.Launch the url in the browser
+2.Enter the schooladmin username and password
+3.Click on "login" button
+4.SDM page should be launched
+5.Click on "Literacy pro"
+6.Dashboard screen will be displayed
+7.Click on Library tab
+8.Click on search 
+9.Search book name and click on enter
+10.The searched book should be displayed with book name, author name and ratings
+11. When Flipped over the book should display author name, ratings, Lexile, Word count, pages, Earn upto points, Description
+12.Verify the left section and its contents.
+13. Should display Titles, Reading Interests, Lexile level, Genre, Series, Format, Rating
+14. Under Titles section should display the following checkbox
+Recommended for me
+New arrivals
+Popular Reads
+Assigned to me (Should display red dot if there is any books/quiz/checkups assigned)
+ebooks
+In My Lexile Rangs
+In My School Library
+In Scholastic eBook Collections
+With Audio
+With HiLo
+With Read & Think
+15. Under Reading Interests section should display the following checkbox
+Action & Adventure
+Animals & Pets
+Biographies
+Celebrations
+Classics
+Folktales & Legends
+Food & Drink
+Friends, Family & Growing Up
+History
+When clicked on view more text should display the below details
+Humor
+Miscellaneous
+Music & Art
+Mystery
+Nature & the Environment
+Romance & Relationships
+Science & Technology
+Science Fiction & Fantasy
+Space
+Sports & Hobbies
+World Cultures & Geography
+When clicked on view less should display from Action & Adventure to history
+16. Under Lexile level should display from and to range with search option
+17.Under Genre section should display the following radio button
+Fiction and Non Fiction
+18.Under Series section should display the series books with check boxes
+19. Under Format section should display the following details with check boxes
+Chapter Book
+Early Reader
+Graphic Novel
+Informational Text
+Magazine articles and Flyers
+Novel
+Picture Book
+Play
+Poetry
+Reference
+Series Book
+Short Stories
+20. Under Rating section should display the following radio button
+5 star rating
+4 star rating and up
+3 star rating and up
+2 star rating and up
+1 star rating and up
+21. There should be refresh button with gray color and apply button with blue color
+22.Click on view books per page dropdown
+23.Should display show 60,show 120,show 180,show 240
+24.By default Should display show 60
+25.Verify clicking on download button 
+26.Should be able to download the e-books
+26.Verify clicking on print button 
+27.Should display Book details with Library,Title,Author,Lexile code,Lexile,GRL,Points

@@ -1,0 +1,18 @@
+Instructions given for story LIT-22467
+
+
+Context:
+You already know the application URL. Log in as a student and click on library books and check for plan B (Requirement mentioned in story) please check existing scripts and Use the existing methods and continue the automation.
+
+Rules:
+- Use the existing methods but do not modify any existing method. If additional
+  functionality is required, create new methods instead.
+
+- Automate for plan B only. 
+
+  I will tell you if any changes are needed.
+- Add the scenario to ScholasticLibrary.feature, steps to librarySteps,
+  page methods to libraryPage. Do not create new feature, step or page files.
+- One scenario with a single login covering all checks.
+
+Attached: Jira screenshot, HTML (see this folder).

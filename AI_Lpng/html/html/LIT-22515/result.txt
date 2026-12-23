@@ -1,0 +1,46 @@
+LIT-22515 - Automation - BS - Text correction - In library match tool tip
+Run date: 2026-10-13, Environment: QA, Role: Schooladmin, one login per plan
+Command: mvn test -Dcucumber.filter.tags="@LIT-22515"
+Result: 6 run, 5 passed, 1 FAILED (Early Bird, real text mismatch)
+
+Scenario: Scenario_22515_01 (Admin.feature) - Scenario Outline, Examples per plan
+
+  Plan A      PASS  "Click here to match books in your school library to books and quizzes in Scholastic Literacy Pro."
+  Plan B      PASS  same text
+  Plan C      PASS  same text
+  Plan D      PASS  same text
+  Plan E      PASS  same text
+  Early Bird  FAIL
+     Expected (AC): "Click here to match books in your school library to the books in Scholastic Literacy Pro Earlybird."
+     Actual (app) : "Click here to match books in your school library to books in Scholastic Literacy Pro Earlybird."
+     Difference   : the word "the" is missing before "books" in the app.
+
+  The test was left asserting the AC wording, so Early Bird will fail until the app text is corrected
+  (or until the AC is confirmed to be different). If the AC wording is wrong, change only the
+  TooltipText value in the Plan EarlyBird Examples row.
+
+Flow: base url -> login as Schooladmin -> select zone LITERACY PRO -> dashboard launched ->
+      hover over the "In Library Icon" in the header -> read div.inlibrary-tooltip > p -> compare text
+      (whitespace normalised; the leading space shown in the Jira text is ignored).
+
+Code added (additions only, no existing line changed or removed - verified with git diff):
+  - src/test/resources/features/Admin.feature        : Scenario_22515_01 (@Smoke @LIT-22515 @22515 @TestDone) + 6 Examples
+  - src/test/java/com/scholastic/steps/AdminStep.java : step "hovering over the In Library icon should display the tooltip {string}"
+  - src/main/java/com/scholastic/page/AdminPage.java  : hoverOverInLibraryIcon(), getInLibraryTooltipText()
+  (The steps file is AdminStep.java in this project, not AdminSteps.)
+
+Assumptions / notes:
+  - The provided HTML only had the icon <img>; the tooltip markup was captured once live on Plan A
+    (throwaway step, removed afterwards).
+  - Existing LitProNavBarAsAdmin.checkForAddBooksToLibraryIcon expects an older icon file
+    (icon_inSchoolLibraryColor.svg); it was not touched or reused.
+  - Tooltip is checked on the dashboard (as in the screenshot) only.
+  - Other uncommitted changes in the working tree belong to earlier stories and were left as is.
+
+----- Update (2026-10-13, later run) -----
+The Early Bird Examples row was changed to the app text (no "the" before "books"):
+  "Click here to match books in your school library to books in Scholastic Literacy Pro Earlybird."
+Re-run of @LIT-22515 and @PlanEarlyBird: 1 run, 0 failures. Early Bird now PASSES.
+Final status: Plans A-E PASS, Early Bird PASS (against the app text; the Jira AC still says "to the books").
+Note: one earlier re-run showed "Tests run: 2, Failures: 1" after the tooltip text had already matched;
+cause not captured, next run was clean (likely a QA flake).

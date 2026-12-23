@@ -1,0 +1,1835 @@
+URL: https://idm-qa-lp.scholasticlearningzone.com/ng/#/library/books-list
+A.skip-toMainContentLink | style=null | transform=matrix(1, 0, 0, 1, 0, -66) | zoom=1 | rect=1511x66
+UL.navbar-nav me-auto mb-2 mb-lg-0 nav justify-content-center menu-center header-menu | style=null | transform=matrix(1, 0, 0, 1, 0, -30.5) | zoom=1 | rect=1526x61
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 0%; | transform=none | zoom=1 | rect=0x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 0%; | transform=none | zoom=1 | rect=0x24
+SPAN.halfStar | style=width: 0%; | transform=none | zoom=1 | rect=0x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 0%; | transform=none | zoom=1 | rect=0x24
+SPAN.halfStar | style=width: 0%; | transform=none | zoom=1 | rect=0x24
+SPAN.halfStar | style=width: 0%; | transform=none | zoom=1 | rect=0x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 0%; | transform=none | zoom=1 | rect=0x24
+SPAN.halfStar | style=width: 0%; | transform=none | zoom=1 | rect=0x24
+SPAN.halfStar | style=width: 0%; | transform=none | zoom=1 | rect=0x24
+SPAN.halfStar | style=width: 0%; | transform=none | zoom=1 | rect=0x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 0%; | transform=none | zoom=1 | rect=0x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 0%; | transform=none | zoom=1 | rect=0x24
+SPAN.halfStar | style=width: 0%; | transform=none | zoom=1 | rect=0x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 0%; | transform=none | zoom=1 | rect=0x24
+SPAN.halfStar | style=width: 0%; | transform=none | zoom=1 | rect=0x24
+SPAN.halfStar | style=width: 0%; | transform=none | zoom=1 | rect=0x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 0%; | transform=none | zoom=1 | rect=0x24
+SPAN.halfStar | style=width: 0%; | transform=none | zoom=1 | rect=0x24
+SPAN.halfStar | style=width: 0%; | transform=none | zoom=1 | rect=0x24
+SPAN.halfStar | style=width: 0%; | transform=none | zoom=1 | rect=0x24
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: auto; height: 100%; | transform=none | zoom=1 | rect=208x325
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 0%; | transform=none | zoom=1 | rect=0x24
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: auto; height: 100%; | transform=none | zoom=1 | rect=260x325
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 50%; | transform=none | zoom=1 | rect=7x24
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: auto; height: 100%; | transform=none | zoom=1 | rect=228x325
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 30%; | transform=none | zoom=1 | rect=4x24
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: auto; height: 100%; | transform=none | zoom=1 | rect=228x325
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 30%; | transform=none | zoom=1 | rect=4x24
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: auto; height: 100%; | transform=none | zoom=1 | rect=228x325
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 20%; | transform=none | zoom=1 | rect=3x24
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: auto; height: 100%; | transform=none | zoom=1 | rect=228x325
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 10%; | transform=none | zoom=1 | rect=1x24
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: auto; height: 100%; | transform=none | zoom=1 | rect=226x325
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 30%; | transform=none | zoom=1 | rect=4x24
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: auto; height: 100%; | transform=none | zoom=1 | rect=261x325
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: auto; height: 100%; | transform=none | zoom=1 | rect=262x325
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: auto; height: 100%; | transform=none | zoom=1 | rect=262x325
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: auto; height: 100%; | transform=none | zoom=1 | rect=262x325
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: auto; height: 100%; | transform=none | zoom=1 | rect=261x325
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: auto; height: 100%; | transform=none | zoom=1 | rect=262x325
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: auto; height: 100%; | transform=none | zoom=1 | rect=261x325
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: auto; height: 100%; | transform=none | zoom=1 | rect=261x325
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: auto; height: 100%; | transform=none | zoom=1 | rect=259x325
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: auto; height: 100%; | transform=none | zoom=1 | rect=259x325
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: auto; height: 100%; | transform=none | zoom=1 | rect=259x325
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: auto; height: 100%; | transform=none | zoom=1 | rect=312x325
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: auto; height: 100%; | transform=none | zoom=1 | rect=260x325
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: auto; height: 100%; | transform=none | zoom=1 | rect=260x325
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: auto; height: 100%; | transform=none | zoom=1 | rect=217x325
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: auto; height: 100%; | transform=none | zoom=1 | rect=217x325
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: auto; height: 100%; | transform=none | zoom=1 | rect=242x325
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: auto; height: 100%; | transform=none | zoom=1 | rect=254x325
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: auto; height: 100%; | transform=none | zoom=1 | rect=256x325
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: auto; height: 100%; | transform=none | zoom=1 | rect=247x325
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: auto; height: 100%; | transform=none | zoom=1 | rect=257x325
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: auto; height: 100%; | transform=none | zoom=1 | rect=257x325
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: auto; height: 100%; | transform=none | zoom=1 | rect=235x325
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: auto; height: 100%; | transform=none | zoom=1 | rect=220x325
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: auto; height: 100%; | transform=none | zoom=1 | rect=253x325
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: auto; height: 100%; | transform=none | zoom=1 | rect=244x325
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: auto; height: 100%; | transform=none | zoom=1 | rect=243x325
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: auto; height: 100%; | transform=none | zoom=1 | rect=228x325
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 10%; | transform=none | zoom=1 | rect=1x24
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: auto; height: 100%; | transform=none | zoom=1 | rect=277x325
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 40%; | transform=none | zoom=1 | rect=6x24
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: 100%; height: auto; | transform=none | zoom=1 | rect=271x242
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 30%; | transform=none | zoom=1 | rect=4x24
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: auto; height: 100%; | transform=none | zoom=1 | rect=208x325
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 0%; | transform=none | zoom=1 | rect=0x24
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: auto; height: 100%; | transform=none | zoom=1 | rect=207x325
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 0%; | transform=none | zoom=1 | rect=0x24
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: 100%; height: auto; | transform=none | zoom=1 | rect=271x204
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 30%; | transform=none | zoom=1 | rect=4x24
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: auto; height: 100%; | transform=none | zoom=1 | rect=263x325
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 20%; | transform=none | zoom=1 | rect=3x24
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: auto; height: 100%; | transform=none | zoom=1 | rect=280x325
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 30%; | transform=none | zoom=1 | rect=4x24
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: auto; height: 100%; | transform=none | zoom=1 | rect=210x325
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 20%; | transform=none | zoom=1 | rect=3x24
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: auto; height: 100%; | transform=none | zoom=1 | rect=228x325
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 30%; | transform=none | zoom=1 | rect=4x24
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: auto; height: 100%; | transform=none | zoom=1 | rect=228x325
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 20%; | transform=none | zoom=1 | rect=3x24
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: auto; height: 100%; | transform=none | zoom=1 | rect=207x325
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 10%; | transform=none | zoom=1 | rect=1x24
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: auto; height: 100%; | transform=none | zoom=1 | rect=261x325
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 40%; | transform=none | zoom=1 | rect=6x24
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: auto; height: 100%; | transform=none | zoom=1 | rect=214x325
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 10%; | transform=none | zoom=1 | rect=1x24
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: auto; height: 100%; | transform=none | zoom=1 | rect=228x325
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 30%; | transform=none | zoom=1 | rect=4x24
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: auto; height: 100%; | transform=none | zoom=1 | rect=249x325
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 40%; | transform=none | zoom=1 | rect=6x24
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: auto; height: 100%; | transform=none | zoom=1 | rect=228x325
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 10%; | transform=none | zoom=1 | rect=1x24
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: auto; height: 100%; | transform=none | zoom=1 | rect=260x325
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 40%; | transform=none | zoom=1 | rect=6x24
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: auto; height: 100%; | transform=none | zoom=1 | rect=216x325
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 20%; | transform=none | zoom=1 | rect=3x24
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: auto; height: 100%; | transform=none | zoom=1 | rect=277x325
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 40%; | transform=none | zoom=1 | rect=6x24
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: auto; height: 100%; | transform=none | zoom=1 | rect=243x325
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 20%; | transform=none | zoom=1 | rect=3x24
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: auto; height: 100%; | transform=none | zoom=1 | rect=237x325
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 30%; | transform=none | zoom=1 | rect=4x24
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: auto; height: 100%; | transform=none | zoom=1 | rect=229x325
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 20%; | transform=none | zoom=1 | rect=3x24
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: auto; height: 100%; | transform=none | zoom=1 | rect=260x325
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 50%; | transform=none | zoom=1 | rect=7x24
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: auto; height: 100%; | transform=none | zoom=1 | rect=228x325
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 20%; | transform=none | zoom=1 | rect=3x24
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: 100%; height: auto; | transform=none | zoom=1 | rect=271x271
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 50%; | transform=none | zoom=1 | rect=7x24
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: auto; height: 100%; | transform=none | zoom=1 | rect=260x325
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 20%; | transform=none | zoom=1 | rect=3x24
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: auto; height: 100%; | transform=none | zoom=1 | rect=244x325
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 20%; | transform=none | zoom=1 | rect=3x24
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: auto; height: 100%; | transform=none | zoom=1 | rect=244x325
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 30%; | transform=none | zoom=1 | rect=4x24
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: auto; height: 100%; | transform=none | zoom=1 | rect=260x325
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 40%; | transform=none | zoom=1 | rect=6x24
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: auto; height: 100%; | transform=none | zoom=1 | rect=213x325
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 20%; | transform=none | zoom=1 | rect=3x24
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: auto; height: 100%; | transform=none | zoom=1 | rect=253x325
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 40%; | transform=none | zoom=1 | rect=6x24
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: auto; height: 100%; | transform=none | zoom=1 | rect=251x325
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 20%; | transform=none | zoom=1 | rect=3x24
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: auto; height: 100%; | transform=none | zoom=1 | rect=244x325
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 20%; | transform=none | zoom=1 | rect=3x24
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: auto; height: 100%; | transform=none | zoom=1 | rect=269x325
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 30%; | transform=none | zoom=1 | rect=4x24
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: auto; height: 100%; | transform=none | zoom=1 | rect=260x325
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 40%; | transform=none | zoom=1 | rect=6x24
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: auto; height: 100%; | transform=none | zoom=1 | rect=280x325
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 30%; | transform=none | zoom=1 | rect=4x24
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: auto; height: 100%; | transform=none | zoom=1 | rect=208x325
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 20%; | transform=none | zoom=1 | rect=3x24
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: auto; height: 100%; | transform=none | zoom=1 | rect=229x325
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 20%; | transform=none | zoom=1 | rect=3x24
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: auto; height: 100%; | transform=none | zoom=1 | rect=260x325
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 50%; | transform=none | zoom=1 | rect=7x24
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: auto; height: 100%; | transform=none | zoom=1 | rect=250x325
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 30%; | transform=none | zoom=1 | rect=4x24
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: auto; height: 100%; | transform=none | zoom=1 | rect=244x325
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 40%; | transform=none | zoom=1 | rect=6x24
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: auto; height: 100%; | transform=none | zoom=1 | rect=228x325
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 0%; | transform=none | zoom=1 | rect=0x24
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: auto; height: 100%; | transform=none | zoom=1 | rect=244x325
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 30%; | transform=none | zoom=1 | rect=4x24
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: auto; height: 100%; | transform=none | zoom=1 | rect=228x325
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 20%; | transform=none | zoom=1 | rect=3x24
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: auto; height: 100%; | transform=none | zoom=1 | rect=281x325
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 20%; | transform=none | zoom=1 | rect=3x24
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: auto; height: 100%; | transform=none | zoom=1 | rect=265x325
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 20%; | transform=none | zoom=1 | rect=3x24
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: auto; height: 100%; | transform=none | zoom=1 | rect=228x325
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 20%; | transform=none | zoom=1 | rect=3x24
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: auto; height: 100%; | transform=none | zoom=1 | rect=243x325
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 30%; | transform=none | zoom=1 | rect=4x24
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: auto; height: 100%; | transform=none | zoom=1 | rect=228x325
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 10%; | transform=none | zoom=1 | rect=1x24
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: auto; height: 100%; | transform=none | zoom=1 | rect=227x325
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 20%; | transform=none | zoom=1 | rect=3x24
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: auto; height: 100%; | transform=none | zoom=1 | rect=230x325
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 10%; | transform=none | zoom=1 | rect=1x24
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: auto; height: 100%; | transform=none | zoom=1 | rect=228x325
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 20%; | transform=none | zoom=1 | rect=3x24
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: auto; height: 100%; | transform=none | zoom=1 | rect=222x325
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 30%; | transform=none | zoom=1 | rect=4x24
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: auto; height: 100%; | transform=none | zoom=1 | rect=281x325
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 20%; | transform=none | zoom=1 | rect=3x24
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: auto; height: 100%; | transform=none | zoom=1 | rect=228x325
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 0%; | transform=none | zoom=1 | rect=0x24
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: auto; height: 100%; | transform=none | zoom=1 | rect=228x325
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 10%; | transform=none | zoom=1 | rect=1x24
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: 100%; height: auto; | transform=none | zoom=1 | rect=271x204
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 20%; | transform=none | zoom=1 | rect=3x24
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: auto; height: 100%; | transform=none | zoom=1 | rect=222x325
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 20%; | transform=none | zoom=1 | rect=3x24
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: auto; height: 100%; | transform=none | zoom=1 | rect=228x325
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 30%; | transform=none | zoom=1 | rect=4x24
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: auto; height: 100%; | transform=none | zoom=1 | rect=228x325
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 10%; | transform=none | zoom=1 | rect=1x24
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: auto; height: 100%; | transform=none | zoom=1 | rect=228x325
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 20%; | transform=none | zoom=1 | rect=3x24
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: auto; height: 100%; | transform=none | zoom=1 | rect=260x325
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 40%; | transform=none | zoom=1 | rect=6x24
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: auto; height: 100%; | transform=none | zoom=1 | rect=277x325
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 40%; | transform=none | zoom=1 | rect=6x24
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: auto; height: 100%; | transform=none | zoom=1 | rect=228x325
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 20%; | transform=none | zoom=1 | rect=3x24
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: auto; height: 100%; | transform=none | zoom=1 | rect=251x325
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 10%; | transform=none | zoom=1 | rect=1x24
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: auto; height: 100%; | transform=none | zoom=1 | rect=237x325
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 30%; | transform=none | zoom=1 | rect=4x24
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: 100%; height: auto; | transform=none | zoom=1 | rect=271x271
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 40%; | transform=none | zoom=1 | rect=6x24
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: auto; height: 100%; | transform=none | zoom=1 | rect=261x325
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 20%; | transform=none | zoom=1 | rect=3x24
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: auto; height: 100%; | transform=none | zoom=1 | rect=228x325
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 30%; | transform=none | zoom=1 | rect=4x24
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: auto; height: 100%; | transform=none | zoom=1 | rect=237x325
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 10%; | transform=none | zoom=1 | rect=1x24
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: auto; height: 100%; | transform=none | zoom=1 | rect=324x325
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 40%; | transform=none | zoom=1 | rect=6x24
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: auto; height: 100%; | transform=none | zoom=1 | rect=227x325
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 10%; | transform=none | zoom=1 | rect=1x24
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: auto; height: 100%; | transform=none | zoom=1 | rect=208x325
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 20%; | transform=none | zoom=1 | rect=3x24
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: auto; height: 100%; | transform=none | zoom=1 | rect=221x325
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 20%; | transform=none | zoom=1 | rect=3x24
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: auto; height: 100%; | transform=none | zoom=1 | rect=210x325
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 20%; | transform=none | zoom=1 | rect=3x24
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: auto; height: 100%; | transform=none | zoom=1 | rect=209x325
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 20%; | transform=none | zoom=1 | rect=3x24
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: auto; height: 100%; | transform=none | zoom=1 | rect=255x325
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 20%; | transform=none | zoom=1 | rect=3x24
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: auto; height: 100%; | transform=none | zoom=1 | rect=281x325
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 20%; | transform=none | zoom=1 | rect=3x24
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: auto; height: 100%; | transform=none | zoom=1 | rect=228x325
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 20%; | transform=none | zoom=1 | rect=3x24
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: auto; height: 100%; | transform=none | zoom=1 | rect=276x325
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 30%; | transform=none | zoom=1 | rect=4x24
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: auto; height: 100%; | transform=none | zoom=1 | rect=228x325
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 10%; | transform=none | zoom=1 | rect=1x24
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: auto; height: 100%; | transform=none | zoom=1 | rect=208x325
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 20%; | transform=none | zoom=1 | rect=3x24
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: auto; height: 100%; | transform=none | zoom=1 | rect=228x325
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 20%; | transform=none | zoom=1 | rect=3x24
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: auto; height: 100%; | transform=none | zoom=1 | rect=228x325
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 20%; | transform=none | zoom=1 | rect=3x24
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: auto; height: 100%; | transform=none | zoom=1 | rect=208x325
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 10%; | transform=none | zoom=1 | rect=1x24
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: auto; height: 100%; | transform=none | zoom=1 | rect=222x325
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 20%; | transform=none | zoom=1 | rect=3x24
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: auto; height: 100%; | transform=none | zoom=1 | rect=244x325
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 30%; | transform=none | zoom=1 | rect=4x24
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: auto; height: 100%; | transform=none | zoom=1 | rect=266x325
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 30%; | transform=none | zoom=1 | rect=4x24
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: auto; height: 100%; | transform=none | zoom=1 | rect=237x325
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 40%; | transform=none | zoom=1 | rect=6x24
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: 100%; height: auto; | transform=none | zoom=1 | rect=271x241
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 40%; | transform=none | zoom=1 | rect=6x24
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: auto; height: 100%; | transform=none | zoom=1 | rect=251x325
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 20%; | transform=none | zoom=1 | rect=3x24
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: auto; height: 100%; | transform=none | zoom=1 | rect=260x325
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 40%; | transform=none | zoom=1 | rect=6x24
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: auto; height: 100%; | transform=none | zoom=1 | rect=228x325
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 10%; | transform=none | zoom=1 | rect=1x24
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: auto; height: 100%; | transform=none | zoom=1 | rect=258x325
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 20%; | transform=none | zoom=1 | rect=3x24
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: auto; height: 100%; | transform=none | zoom=1 | rect=243x325
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 40%; | transform=none | zoom=1 | rect=6x24
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: auto; height: 100%; | transform=none | zoom=1 | rect=281x325
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 20%; | transform=none | zoom=1 | rect=3x24
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: auto; height: 100%; | transform=none | zoom=1 | rect=281x325
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 20%; | transform=none | zoom=1 | rect=3x24
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: 100%; height: auto; | transform=none | zoom=1 | rect=271x241
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 40%; | transform=none | zoom=1 | rect=6x24
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: auto; height: 100%; | transform=none | zoom=1 | rect=276x325
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 30%; | transform=none | zoom=1 | rect=4x24
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: auto; height: 100%; | transform=none | zoom=1 | rect=222x325
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 20%; | transform=none | zoom=1 | rect=3x24
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: auto; height: 100%; | transform=none | zoom=1 | rect=281x325
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 20%; | transform=none | zoom=1 | rect=3x24
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: 100%; height: auto; | transform=none | zoom=1 | rect=271x241
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 30%; | transform=none | zoom=1 | rect=4x24
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: auto; height: 100%; | transform=none | zoom=1 | rect=251x325
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 30%; | transform=none | zoom=1 | rect=4x24
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: auto; height: 100%; | transform=none | zoom=1 | rect=312x325
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 20%; | transform=none | zoom=1 | rect=3x24
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: auto; height: 100%; | transform=none | zoom=1 | rect=228x325
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 20%; | transform=none | zoom=1 | rect=3x24
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: 100%; height: auto; | transform=none | zoom=1 | rect=271x241
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 40%; | transform=none | zoom=1 | rect=6x24
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: auto; height: 100%; | transform=none | zoom=1 | rect=228x325
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 10%; | transform=none | zoom=1 | rect=1x24
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: auto; height: 100%; | transform=none | zoom=1 | rect=260x325
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 40%; | transform=none | zoom=1 | rect=6x24
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: auto; height: 100%; | transform=none | zoom=1 | rect=263x325
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 20%; | transform=none | zoom=1 | rect=3x24
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: 100%; height: auto; | transform=none | zoom=1 | rect=271x241
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 30%; | transform=none | zoom=1 | rect=4x24
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: 100%; height: auto; | transform=none | zoom=1 | rect=271x241
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 30%; | transform=none | zoom=1 | rect=4x24
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: auto; height: 100%; | transform=none | zoom=1 | rect=257x325
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 30%; | transform=none | zoom=1 | rect=4x24
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: auto; height: 100%; | transform=none | zoom=1 | rect=228x325
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 20%; | transform=none | zoom=1 | rect=3x24
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: auto; height: 100%; | transform=none | zoom=1 | rect=260x325
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 40%; | transform=none | zoom=1 | rect=6x24
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: 100%; height: auto; | transform=none | zoom=1 | rect=271x271
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 50%; | transform=none | zoom=1 | rect=7x24
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: auto; height: 100%; | transform=none | zoom=1 | rect=276x325
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 30%; | transform=none | zoom=1 | rect=4x24
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: 100%; height: auto; | transform=none | zoom=1 | rect=271x241
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 40%; | transform=none | zoom=1 | rect=6x24
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: 100%; height: auto; | transform=none | zoom=1 | rect=271x241
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 40%; | transform=none | zoom=1 | rect=6x24
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: 100%; height: auto; | transform=none | zoom=1 | rect=271x241
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 40%; | transform=none | zoom=1 | rect=6x24
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: auto; height: 100%; | transform=none | zoom=1 | rect=237x325
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 30%; | transform=none | zoom=1 | rect=4x24
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: auto; height: 100%; | transform=none | zoom=1 | rect=250x325
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 40%; | transform=none | zoom=1 | rect=6x24
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: auto; height: 100%; | transform=none | zoom=1 | rect=250x325
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 30%; | transform=none | zoom=1 | rect=4x24
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: auto; height: 100%; | transform=none | zoom=1 | rect=281x325
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 10%; | transform=none | zoom=1 | rect=1x24
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: auto; height: 100%; | transform=none | zoom=1 | rect=222x325
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 20%; | transform=none | zoom=1 | rect=3x24
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: auto; height: 100%; | transform=none | zoom=1 | rect=230x325
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 30%; | transform=none | zoom=1 | rect=4x24
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: 100%; height: auto; | transform=none | zoom=1 | rect=271x270
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 20%; | transform=none | zoom=1 | rect=3x24
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: auto; height: 100%; | transform=none | zoom=1 | rect=251x325
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 30%; | transform=none | zoom=1 | rect=4x24
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: auto; height: 100%; | transform=none | zoom=1 | rect=243x325
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 20%; | transform=none | zoom=1 | rect=3x24
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: auto; height: 100%; | transform=none | zoom=1 | rect=237x325
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 40%; | transform=none | zoom=1 | rect=6x24
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: auto; height: 100%; | transform=none | zoom=1 | rect=312x325
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 20%; | transform=none | zoom=1 | rect=3x24
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: auto; height: 100%; | transform=none | zoom=1 | rect=211x325
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 30%; | transform=none | zoom=1 | rect=4x24
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: auto; height: 100%; | transform=none | zoom=1 | rect=302x325
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 30%; | transform=none | zoom=1 | rect=4x24
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: 100%; height: auto; | transform=none | zoom=1 | rect=271x241
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 40%; | transform=none | zoom=1 | rect=6x24
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: auto; height: 100%; | transform=none | zoom=1 | rect=237x325
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 30%; | transform=none | zoom=1 | rect=4x24
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: auto; height: 100%; | transform=none | zoom=1 | rect=266x325
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 30%; | transform=none | zoom=1 | rect=4x24
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: auto; height: 100%; | transform=none | zoom=1 | rect=244x325
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 30%; | transform=none | zoom=1 | rect=4x24
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: auto; height: 100%; | transform=none | zoom=1 | rect=244x325
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 30%; | transform=none | zoom=1 | rect=4x24
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: 100%; height: auto; | transform=none | zoom=1 | rect=271x241
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 40%; | transform=none | zoom=1 | rect=6x24
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: auto; height: 100%; | transform=none | zoom=1 | rect=312x325
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 20%; | transform=none | zoom=1 | rect=3x24
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: auto; height: 100%; | transform=none | zoom=1 | rect=237x325
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 10%; | transform=none | zoom=1 | rect=1x24
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: auto; height: 100%; | transform=none | zoom=1 | rect=237x325
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 30%; | transform=none | zoom=1 | rect=4x24
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: 100%; height: auto; | transform=none | zoom=1 | rect=271x241
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 40%; | transform=none | zoom=1 | rect=6x24
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: auto; height: 100%; | transform=none | zoom=1 | rect=276x325
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 30%; | transform=none | zoom=1 | rect=4x24
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: auto; height: 100%; | transform=none | zoom=1 | rect=311x325
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 30%; | transform=none | zoom=1 | rect=4x24
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: auto; height: 100%; | transform=none | zoom=1 | rect=266x325
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 30%; | transform=none | zoom=1 | rect=4x24
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: auto; height: 100%; | transform=none | zoom=1 | rect=237x325
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 30%; | transform=none | zoom=1 | rect=4x24
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: auto; height: 100%; | transform=none | zoom=1 | rect=281x325
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 40%; | transform=none | zoom=1 | rect=6x24
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: 100%; height: auto; | transform=none | zoom=1 | rect=271x241
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 40%; | transform=none | zoom=1 | rect=6x24
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: auto; height: 100%; | transform=none | zoom=1 | rect=210x325
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 30%; | transform=none | zoom=1 | rect=4x24
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: auto; height: 100%; | transform=none | zoom=1 | rect=237x325
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 20%; | transform=none | zoom=1 | rect=3x24
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: auto; height: 100%; | transform=none | zoom=1 | rect=250x325
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 30%; | transform=none | zoom=1 | rect=4x24
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: 100%; height: auto; | transform=none | zoom=1 | rect=271x241
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 40%; | transform=none | zoom=1 | rect=6x24
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: auto; height: 100%; | transform=none | zoom=1 | rect=271x325
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 30%; | transform=none | zoom=1 | rect=4x24
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: auto; height: 100%; | transform=none | zoom=1 | rect=258x325
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 30%; | transform=none | zoom=1 | rect=4x24
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: auto; height: 100%; | transform=none | zoom=1 | rect=237x325
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 20%; | transform=none | zoom=1 | rect=3x24
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: auto; height: 100%; | transform=none | zoom=1 | rect=237x325
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 20%; | transform=none | zoom=1 | rect=3x24
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: auto; height: 100%; | transform=none | zoom=1 | rect=237x325
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 30%; | transform=none | zoom=1 | rect=4x24
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: auto; height: 100%; | transform=none | zoom=1 | rect=244x325
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 30%; | transform=none | zoom=1 | rect=4x24
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: auto; height: 100%; | transform=none | zoom=1 | rect=256x325
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 10%; | transform=none | zoom=1 | rect=1x24
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: auto; height: 100%; | transform=none | zoom=1 | rect=280x325
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 40%; | transform=none | zoom=1 | rect=6x24
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: auto; height: 100%; | transform=none | zoom=1 | rect=222x325
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 20%; | transform=none | zoom=1 | rect=3x24
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: auto; height: 100%; | transform=none | zoom=1 | rect=237x325
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 20%; | transform=none | zoom=1 | rect=3x24
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: auto; height: 100%; | transform=none | zoom=1 | rect=280x325
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 30%; | transform=none | zoom=1 | rect=4x24
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: auto; height: 100%; | transform=none | zoom=1 | rect=262x325
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 40%; | transform=none | zoom=1 | rect=6x24
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: auto; height: 100%; | transform=none | zoom=1 | rect=210x325
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 30%; | transform=none | zoom=1 | rect=4x24
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: auto; height: 100%; | transform=none | zoom=1 | rect=229x325
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 30%; | transform=none | zoom=1 | rect=4x24
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: auto; height: 100%; | transform=none | zoom=1 | rect=210x325
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 30%; | transform=none | zoom=1 | rect=4x24
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: 100%; height: auto; | transform=none | zoom=1 | rect=271x241
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 40%; | transform=none | zoom=1 | rect=6x24
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: auto; height: 100%; | transform=none | zoom=1 | rect=237x325
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 40%; | transform=none | zoom=1 | rect=6x24
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: auto; height: 100%; | transform=none | zoom=1 | rect=232x325
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 30%; | transform=none | zoom=1 | rect=4x24
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: auto; height: 100%; | transform=none | zoom=1 | rect=228x325
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 30%; | transform=none | zoom=1 | rect=4x24
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: auto; height: 100%; | transform=none | zoom=1 | rect=258x325
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 20%; | transform=none | zoom=1 | rect=3x24
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: auto; height: 100%; | transform=none | zoom=1 | rect=276x325
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 40%; | transform=none | zoom=1 | rect=6x24
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: auto; height: 100%; | transform=none | zoom=1 | rect=244x325
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 30%; | transform=none | zoom=1 | rect=4x24
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: 100%; height: auto; | transform=none | zoom=1 | rect=271x271
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 30%; | transform=none | zoom=1 | rect=4x24
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: 100%; height: auto; | transform=none | zoom=1 | rect=271x271
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 40%; | transform=none | zoom=1 | rect=6x24
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: auto; height: 100%; | transform=none | zoom=1 | rect=324x325
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 40%; | transform=none | zoom=1 | rect=6x24
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: auto; height: 100%; | transform=none | zoom=1 | rect=204x325
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 10%; | transform=none | zoom=1 | rect=1x24
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: auto; height: 100%; | transform=none | zoom=1 | rect=237x325
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 20%; | transform=none | zoom=1 | rect=3x24
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: 100%; height: auto; | transform=none | zoom=1 | rect=271x222
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 30%; | transform=none | zoom=1 | rect=4x24
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: auto; height: 100%; | transform=none | zoom=1 | rect=277x325
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 40%; | transform=none | zoom=1 | rect=6x24
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: auto; height: 100%; | transform=none | zoom=1 | rect=312x325
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 30%; | transform=none | zoom=1 | rect=4x24
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: auto; height: 100%; | transform=none | zoom=1 | rect=237x325
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 20%; | transform=none | zoom=1 | rect=3x24
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: auto; height: 100%; | transform=none | zoom=1 | rect=228x325
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 20%; | transform=none | zoom=1 | rect=3x24
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: 100%; height: auto; | transform=none | zoom=1 | rect=271x271
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 30%; | transform=none | zoom=1 | rect=4x24
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: auto; height: 100%; | transform=none | zoom=1 | rect=260x325
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 30%; | transform=none | zoom=1 | rect=4x24
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: auto; height: 100%; | transform=none | zoom=1 | rect=281x325
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 10%; | transform=none | zoom=1 | rect=1x24
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: auto; height: 100%; | transform=none | zoom=1 | rect=296x325
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 30%; | transform=none | zoom=1 | rect=4x24
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: auto; height: 100%; | transform=none | zoom=1 | rect=281x325
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 20%; | transform=none | zoom=1 | rect=3x24
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: auto; height: 100%; | transform=none | zoom=1 | rect=210x325
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 20%; | transform=none | zoom=1 | rect=3x24
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: auto; height: 100%; | transform=none | zoom=1 | rect=258x325
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 10%; | transform=none | zoom=1 | rect=1x24
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: 100%; height: auto; | transform=none | zoom=1 | rect=271x271
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 50%; | transform=none | zoom=1 | rect=7x24
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: auto; height: 100%; | transform=none | zoom=1 | rect=228x325
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 10%; | transform=none | zoom=1 | rect=1x24
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: auto; height: 100%; | transform=none | zoom=1 | rect=259x325
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 20%; | transform=none | zoom=1 | rect=3x24
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: auto; height: 100%; | transform=none | zoom=1 | rect=312x325
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 20%; | transform=none | zoom=1 | rect=3x24
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: auto; height: 100%; | transform=none | zoom=1 | rect=260x325
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 30%; | transform=none | zoom=1 | rect=4x24
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: auto; height: 100%; | transform=none | zoom=1 | rect=228x325
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 20%; | transform=none | zoom=1 | rect=3x24
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: auto; height: 100%; | transform=none | zoom=1 | rect=277x325
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 40%; | transform=none | zoom=1 | rect=6x24
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: auto; height: 100%; | transform=none | zoom=1 | rect=238x325
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 30%; | transform=none | zoom=1 | rect=4x24
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: auto; height: 100%; | transform=none | zoom=1 | rect=244x325
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 20%; | transform=none | zoom=1 | rect=3x24
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: auto; height: 100%; | transform=none | zoom=1 | rect=252x325
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 30%; | transform=none | zoom=1 | rect=4x24
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: 100%; height: auto; | transform=none | zoom=1 | rect=271x241
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 40%; | transform=none | zoom=1 | rect=6x24
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: auto; height: 100%; | transform=none | zoom=1 | rect=245x325
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 30%; | transform=none | zoom=1 | rect=4x24
+APP-BOOK-CARD.main-card-container scaled | style=null | transform=matrix(1, 0, 0, 1, 0, 0) | zoom=1 | rect=271x512
+DIV. | style=width: 271px; height: 512px; | transform=none | zoom=1 | rect=271x512
+IMG.banner-img | style=visibility: visible; width: auto; height: 100%; | transform=none | zoom=1 | rect=244x325
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 100%; | transform=none | zoom=1 | rect=15x24
+SPAN.halfStar | style=width: 30%; | transform=none | zoom=1 | rect=4x24
+IMG.revert-icon | style=null | transform=matrix(-1, 0, 0, -1, 0, 0) | zoom=1 | rect=6x9
+DIV.book-container-outer scaler | style=width: 486px; height: 648px; left: 521.194px; transform: scale(0.993056); | transform=matrix(0.993056, 0, 0, 0.993056, 0, 0) | zoom=1 | rect=483x644
+DIV.book-container single-page | style=width: 486px; height: 648px; | transform=none | zoom=1 | rect=483x644
+DIV.audio-controls-wrapper | style=null | transform=matrix(1, 0, 0, 1, -255, 0) | zoom=1 | rect=510x0
+IFRAME.x-origin-frame | style=width: 0px; height: 0px; position: absolute; top: -1000px; | transform=none | zoom=1 | rect=0x0

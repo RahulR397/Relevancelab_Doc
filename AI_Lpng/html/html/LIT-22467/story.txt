@@ -1,0 +1,22 @@
+Ticket: LIT-22467  
+Space: LitProNextGen-MVP
+Title: Automation - BS - Plan B - Some filters should not be shown for student Profile
+
+
+Acceptance Criteria 
+
+Given I am a user (Student) and I have subscribed to Plan -B (applicable packs - eBook Quiz pack, Print books Quiz pack)
+
+And I have navigated to library page  >> Books
+
+Then the following filters should not be shown
+
+eBooks
+
+with Audio
+
+In Scholastic eBook collections
+
+with Quizzes
+
+with Read and Think 

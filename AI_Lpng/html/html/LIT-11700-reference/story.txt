@@ -1,0 +1,22 @@
+Ticket: LIT-11700
+Space: LitProNextGen-MVP
+Title: Automation - As a student, I want to use zoom functionality so that I can have a better reading experience.
+Jira screenshot: optional (story text below is complete)
+
+Acceptance Criteria (numbered so flow.txt and result.txt can refer to them):
+Given I am a user, and I have opened any ebook by clicking on the "Read" button
+AC1  I should see the "Zoom" icon as mentioned in the design.
+AC2  When the user clicks the zoom icon, it expands to show: zoom in, zoom out, fit to screen, 100% and other percentages.
+AC3  When the user clicks the zoom-in button, it zooms in by 10%.
+AC4  When the user clicks the zoom-out button, it zooms out by 10%.
+AC5  When the user clicks "Fit to screen", the eReader displays the content at 100% most of the time.
+     (If not 100%: when the height is more it fits the height first, when the length is more it fits the length first.)
+AC6  The percentage under the zoom-in and zoom-out buttons shows the zoom the user is viewing and changes when zoom is used.
+AC7  The quick selections 125% to 200% change the display accordingly when clicked.
+
+Additional requirements:
+AC8  The zoom is set back to default when the book is closed.
+AC9  The zoom setting remains when navigating from one page to another or jumping with the jump box.
+AC10 The zoom menu closes when the user clicks anywhere outside the page or selects any other toolbar option.
+AC11 Works on tablets, iPads, laptops, desktops and IWB boards.        (manual - not automatable on desktop Chrome)
+AC12 Responsive to finger touch and mouse pad interactions.            (manual - not automatable on desktop Chrome)

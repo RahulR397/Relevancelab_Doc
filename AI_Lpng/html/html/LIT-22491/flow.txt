@@ -1,0 +1,31 @@
+Story: LIT-22491 - Enable Family Zone by default (School Admin)
+One scenario per plan. Written by Claude from story.txt, instructions.txt and the HTML in this folder.
+Two logins are needed: the existing School Admin creates the new admin, then the new admin logs in.
+
+Acceptance criteria (numbered by Claude from story.txt):
+AC1  For a new organization on Plans A, B, C, D, E and Literacy Pro Early Bird, "Enable Family Zone" is
+     checked (enabled) by default
+
+Step | Role             | Action                                              | HTML / screenshot                  | Expected                                  | AC
+1    | School Admin     | Log in (SchooladminUser)                            | existing page                      | SDM shown                                 | -
+2    | School Admin     | Manage Users > Administrators > Add Manually,       | existing LIT-10836/10837 steps     | New admin created, password set           | -
+     |                  | create a random admin, set the password, log out    |                                    |                                           |
+3    | New School Admin | Log in, LITERACY PRO zone, finish onboarding        | existing LIT-10837 steps           | Admin dashboard shown                     | -
+4    | New School Admin | Click through the tabs                              | existing step                      | Dashboard, Library, Assessment, Reports,  | -
+     |                  |                                                     |                                    | Settings open (missing tabs skipped)      |
+5    | New School Admin | Open Settings, check Family Zone Settings           | FamilyzoneSettings.html,           | "Enable Family Zone" toggle on            | AC1
+     |                  |                                                     | screenshots/enablefamilyzonesettings.png |                                     |
+     |                  | (failure looks like)                                | DisableFamilyzoneSettings.html,    | toggle off, "is disabled"                 |
+     |                  |                                                     | screenshots/disablefamilyzonesettings.png.png |                          |
+
+How "enabled" is verified (all must match):
+  - input#toggle-enable_parent_zone is selected
+  - its aria-checked attribute is "true"
+  - the switch label reads "Enable Family Zone is enabled"
+
+Important limitation:
+  The story is about a NEW ORGANIZATION. Creating a new School Admin does not create a new organization:
+  the new admin joins the plan's existing organization (for example AUTOMATION_PLANA). So this test
+  checks the Family Zone setting of that existing organization as the new admin sees it. If another test
+  or a user turns Family Zone off for that organization, this test fails even if new organizations
+  are correct. A true "new organization" test needs an organization created in SDM.

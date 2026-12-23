@@ -1,0 +1,47 @@
+Result for LIT-11669  (written by Claude on 2026-10-12)
+
+Status: Automated. Passing on QA for Plans A, C, D and E.
+        Early Bird FAILS: no Early Bird book card shows the number of pages (see "Finding").
+Run command:  mvn test -Dcucumber.filter.tags="@LIT-11669"
+Runtime: about 45 minutes for five plans (every eBook card is flipped; about 8 minutes per 880 cards).
+
+Plan       | Result   | eBook cards checked | With Pages | Without Pages tag | Problems
+A          | Passed   | 880                 | 832        | 48                | 0
+B          | Not automated (no eBooks for the student on QA)
+C          | Passed   | 880                 | 880        | 0                 | 0
+D          | Passed   | 145                 | 145        | 0                 | 0
+E          | Passed   | 780                 | 732        | 48                | 0
+Early Bird | FAILED   | 570                 | 0          | 570               | 0
+
+Acceptance criteria coverage (numbering in flow.txt):
+  AC1 Pages shown right below Word Count after flipping - automated on every eBook card
+  AC2 No tag when the page count is not available       - automated (no empty, 0 or null Pages tag)
+
+Finding (please check with the product owner / developer):
+  - Early Bird: the back of the card shows Collection, Word Count and "Earn up to", but no Pages line,
+    on all 570 eBook cards. The instructions say the functionality is the same on all plans, so this
+    looks like a gap. If Early Bird is not supposed to show pages, remove the Early Bird example or
+    tell Claude to expect no Pages tag there.
+    Evidence: captured/earlybird-card-*.html and captured/earlybird-card-backs.txt
+  - Plans A and E: 48 books have no Pages tag. That is allowed by AC2. The titles are listed in the
+    test log (line "Books without a Pages tag").
+
+Code added (existing methods unchanged, verified with git diff: 0 lines removed):
+  - src/test/resources/features/ScholasticLibrary.feature : Scenario_11669_01 at the end
+  - src/test/java/com/scholastic/steps/LibrarySteps.java   : 1 new step at the end
+  - src/main/java/com/scholastic/page/LibraryPage.java     : new card-back methods at the end
+  - config.properties not changed. Nothing committed.
+
+Tags: @Smoke @LIT-11669 @11669 @TestDone, plus @PlanA ... @PlanEarlyBird on the examples
+
+Decisions and assumptions:
+  - Plans: instructions say A, C, D, E and Early Bird; prerequisites also listed B. Followed the
+    instructions, because Plan B has no eBooks for the student on QA.
+  - "Check for all ebooks" = every card of the "With eBooks" results, on every results page.
+  - The existing step "user save the result count" was not used: it read the count before the
+    eBooks filter had updated it (1485 instead of 880). The new step reads the "<n> Results" label
+    after all cards are checked.
+
+Run notes:
+  - Plan A failed once in the existing step "the user dashboard page should be launched" and passed
+    on rerun.

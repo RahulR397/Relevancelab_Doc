@@ -1,0 +1,9 @@
+Environment: QA (config.properties: Environment=QA)
+Role: student (config key: ZoomUser, password key: pwd)
+)
+Plans:  B 
+Clean up: none.
+
+Local machine notes:
+  - Before each run, delete empty folders inside the project's downloads folder.
+    Otherwise the startup hook fails with AccessDeniedException (OneDrive lock).

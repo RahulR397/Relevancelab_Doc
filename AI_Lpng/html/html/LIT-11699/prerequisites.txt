@@ -1,0 +1,12 @@
+Environment: QA (config.properties: Environment=QA)
+Role: STUDENT (config key: ZoomUser, password key: pwd)
+Zone: LITERACY PRO (same zone name for Early Bird)
+Plans: A, B, C, D, E and Early Bird
+  - Plan F not covered: its QA URL is "TBU" in config.properties
+Test data: none. 
+Clean up: none. The test leaves the toggle on Books at the end.
+Assumption: functionality is the same on all plans and Early Bird (confirmed by run).
+
+Local machine notes:
+  - Before each run, delete empty folders inside the project's downloads folder.
+    Otherwise the startup hook fails with AccessDeniedException (OneDrive lock).

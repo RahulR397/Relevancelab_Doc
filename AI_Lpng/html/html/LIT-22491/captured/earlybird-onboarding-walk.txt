@@ -1,0 +1,77 @@
+SCREEN 1 url=https://idm-qa-ebl.scholasticlearningzone.com/ng/#/onboarding
+  buttons: [Let's Start] class= || arrows:  || text: Hello, SchoolAdmin!
+Let's Start
+  -> click button [Let's Start]
+SCREEN 2 url=https://idm-qa-ebl.scholasticlearningzone.com/ng/#/onboarding
+  buttons:  || arrows: DIV.arrows eb-arrows ; DIV.left_arrow ; DIV.tooltip-arrow ; DIV.right_arrow || text: Open a World of Stories
+
+Discover a diverse selection of levelled books and resources to deliver powerful interactive lessons.
+You can also easily assign books to students in your class at any time.
+
+Previous
+  -> click right_arrow
+SCREEN 3 url=https://idm-qa-ebl.scholasticlearningzone.com/ng/#/onboarding
+  buttons:  || arrows: DIV.arrows eb-arrows ; DIV.left_arrow ; DIV.tooltip-arrow ; DIV.right_arrow || text: Reporting at Your Fingertips
+
+Easily monitor results and reading progress of your students. Drill-down to view detailed reports and key insights.
+Keeping track of your students has never been easier!
+
+Previous
+  -> click right_arrow
+SCREEN 4 url=https://idm-qa-ebl.scholasticlearningzone.com/ng/#/onboarding
+  buttons:  || arrows: DIV.arrows eb-arrows ; DIV.left_arrow ; DIV.tooltip-arrow ; DIV.right_arrow || text: Adjust Settings
+
+Easily tailor settings and awards to suit your needs, ensuring the program works best for you and your students.
+
+Previous
+  -> click right_arrow
+SCREEN 5 url=https://idm-qa-ebl.scholasticlearningzone.com/ng/#/onboarding
+  buttons: [Let's Go] class= || arrows:  || text: Congratulations, SchoolAdmin!
+
+You are now all set!
+
+Let's Go
+  -> click button [Let's Go]
+SCREEN 6 url=https://idm-qa-ebl.scholasticlearningzone.com/ng/#/dashboard
+  buttons: [AUTOMATION_EARLYBIRD] class=btn btn-secondary dropdown-toggle ; [Proficiency] class=btn btn-secondary dropdown-toggle ; [Explore] class=blue-btn w-80 ; [Explore] class=blue-btn w-80 ; [Explore] class=blue-btn w-80 ; [Explore] class=blue-btn w-80 ; [Explore] class=blue-btn w-80 || arrows:  || text: Skip to main content
+Dashboard
+Library
+Assessment
+Reports
+Settings
+Dashboard
+AUTOMATION_EARLYBIRD
+
+Average Activity Score
+
+Activity Pass Rate
+
+Average Words Read per Week
+
+Total Words Read
+
+Proficiency
+Proficiency
+In the Last 30 Days
+Class Top Reading Interests
+See all
+Book Ratings
+Books
+(*)
+(*)
+(*)
+(*)
+(*)
+(*)
+(*)
+(*)
+(*)
+(*)
+(*)
+(*)
+(*)
+(*)
+(*)
+
+Book ratings provide insights into your students' 
+REACHED DASHBOARD
